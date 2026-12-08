@@ -6,6 +6,16 @@
       "siteUrl": null,
       "articles": [
         {
+          "id": "https://specterops.io/?p=31544",
+          "author": "Daniel Heinsen",
+          "description": "The AWS extension is now generally available on the BloodHound platform. Its beta surfaced a recurring lesson: cloud risk is not always obvious, in fact it’s often very complicated. The attack paths that an adversary may take are often the culmination of external trusts, layers of complicated policies, and a web of account trust relationships […]\nThe post What AWS Beta Customers Found: Complicated Permissions and Attack Paths in Plain Sight appeared first on SpecterOps.",
+          "link": "https://specterops.io/blog/2026/12/07/aws-attack-paths-in-practice/",
+          "publishedOn": "2026-12-07T13:00:00.000Z",
+          "wordCount": 4933,
+          "title": "What AWS Beta Customers Found: Complicated Permissions and Attack Paths in Plain Sight",
+          "imageUrl": "https://specterops.io/wp-content/uploads/sites/3/2026/12/Blog-featured-image-–-Attack-path-swap-logo.png"
+        },
+        {
           "id": "https://specterops.io/?p=31436",
           "author": "Jared Atkinson",
           "description": "How the compromise of a single employee can have consequences across an entire enterprise. How Could This Happen? In the aftermath of the 1Password security incident, I’ve seen a considerable amount of discussion questioning how the compromise of a single employee’s GitHub account could have such significant consequences, particularly at a company whose business revolves […]\nThe post Beyond Branch Protection: Understanding GitHub Attack Paths appeared first on SpecterOps.",
@@ -14105,16 +14115,6 @@
           "wordCount": null,
           "title": "Below the Waterline Stage 3 - Writing Red Team Reports Properly",
           "imageUrl": null
-        },
-        {
-          "id": "6aefa0a16d8948f9797bbebf",
-          "author": "Andy Gill",
-          "description": "A radiology college started 'sending' me traffic. In reality, it wasn't. Unpicking a headless crawler with a fake referrer, rotating proxies and a ByteDance-shaped fingerprint, and blocking it with a single Cloudflare rule.",
-          "link": "https://blog.zsec.uk/aocr-org-referrer-bot/",
-          "publishedOn": "2026-11-07T22:21:20.000Z",
-          "wordCount": null,
-          "title": "Who Is aocr.org and Why Is It Reading My Blog?",
-          "imageUrl": null
         }
       ]
     },
@@ -14750,16 +14750,6 @@
           "publishedOn": "2026-11-15T09:25:31.000Z",
           "wordCount": null,
           "title": "Below the Waterline Stage 3 - Writing Red Team Reports Properly",
-          "imageUrl": null
-        },
-        {
-          "id": "6aefa0a16d8948f9797bbebf",
-          "author": "Andy Gill",
-          "description": "A radiology college started 'sending' me traffic. In reality, it wasn't. Unpicking a headless crawler with a fake referrer, rotating proxies and a ByteDance-shaped fingerprint, and blocking it with a single Cloudflare rule.",
-          "link": "https://blog.zsec.uk/aocr-org-referrer-bot/",
-          "publishedOn": "2026-11-07T22:21:20.000Z",
-          "wordCount": null,
-          "title": "Who Is aocr.org and Why Is It Reading My Blog?",
           "imageUrl": null
         }
       ]
@@ -15634,6 +15624,21 @@
       "siteUrl": "https://www.elastic.co/security-labs",
       "articles": [
         {
+          "id": "github-threat-detection-identity-tokens-cicd",
+          "author": "Bryan Porras Blanch",
+          "description": "Elastic Security now ships 50 GitHub threat detection rules. They flag disabled MFA, tokens cloning repositories from unfamiliar networks, and deleted Actions runs. Each alert looks minor alone, so an ES|QL query groups them into one investigation.",
+          "link": "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd",
+          "publishedOn": "2026-12-07T15:30:00.000Z",
+          "wordCount": 26187,
+          "title": "30 new rules for GitHub attacks that start with a stolen identity",
+          "enclosure": {
+            "url": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt061e488c29672498/6b1167eeda47c49d9bbe1b96/image1.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt061e488c29672498/6b1167eeda47c49d9bbe1b96/image1.png"
+        },
+        {
           "id": "aws-remediation-workflows-analyst-approval",
           "author": "Bryan Porras Blanch,Tal Borenstein",
           "description": "AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.",
@@ -15846,6 +15851,16 @@
           "imageUrl": "https://media.jamf.com/images/news/2026/ai-governance-visibility-devices-users.webp?h=400&q=80&w=700"
         },
         {
+          "id": "https://www.jamf.com/blog/lawfulrat-macos-rat/",
+          "author": null,
+          "description": "Jamf Threat Labs discovers and investigates LawfulRAT, a Rust-based macOS remote access trojan and infostealer that disguises as system components, persists through LaunchAgents, shell profiles and Git hooks, and gives its operators hidden desktop and browser control over an encrypted WebSocket tunnel.",
+          "link": "https://www.jamf.com/blog/lawfulrat-macos-rat/",
+          "publishedOn": "2026-12-02T21:00:00.000Z",
+          "wordCount": 7998,
+          "title": "LawfulRAT: a Rust-based macOS RAT that labels its remote control sessions as lawful support",
+          "imageUrl": "https://media.jamf.com/images/news/2026/jtl-lawfulrat-macos-rat.webp?h=400&q=80&w=700"
+        },
+        {
           "id": "https://www.jamf.com/blog/screen-time-legislation-for-schools/",
           "author": null,
           "description": "Screen-time laws are legitimate responses to real concerns. But they only address half the problem.",
@@ -15999,6 +16014,36 @@
       "feedUrl": "https://www.wiz.io/feed/rss.xml",
       "siteUrl": "https://www.wiz.io",
       "articles": [
+        {
+          "id": "https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience",
+          "author": "Rodman Ramezanian",
+          "description": "Why a context-informed approach is critical across Enterprise IT, Cloud and OT - and how Wiz accelerates the transformation.",
+          "link": "https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience",
+          "publishedOn": "2026-12-07T19:27:53.000Z",
+          "wordCount": 31273,
+          "title": "The Threat Landscape Has Evolved. So Has Australia’s Cyber Resilience Playbook.",
+          "enclosure": {
+            "url": "https://www.datocms-assets.com/75231/1794860205-asd-essentials-blog.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://www.datocms-assets.com/75231/1794860205-asd-essentials-blog.png"
+        },
+        {
+          "id": "https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026",
+          "author": "Scott Piper",
+          "description": "The re:Invent announcements that are most impactful to security teams.",
+          "link": "https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026",
+          "publishedOn": "2026-12-07T17:22:10.000Z",
+          "wordCount": 29239,
+          "title": "Top AWS re:Invent Announcements for Security Teams in 2026",
+          "enclosure": {
+            "url": "https://www.datocms-assets.com/75231/1796654653-re-invent-recap.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://www.datocms-assets.com/75231/1796654653-re-invent-recap.png"
+        },
         {
           "id": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available",
           "author": "Erez Talgam",
@@ -16382,6 +16427,16 @@
       "siteUrl": "https://cocomelonc.github.io/",
       "articles": [
         {
+          "id": "https://cocomelonc.github.io/malware/2026/12/06/malware-cryptography-49.html",
+          "author": null,
+          "description": "﷽",
+          "link": "https://cocomelonc.github.io/malware/2026/12/06/malware-cryptography-49.html",
+          "publishedOn": "2026-12-06T23:00:00.000Z",
+          "wordCount": 2048,
+          "title": "Malware and cryptography 49 - encrypt/decrypt payload with Paillier. Simple C example.",
+          "imageUrl": "https://cocomelonc.github.io/assets/images/239/2026-12-08_00-51.png"
+        },
+        {
           "id": "https://cocomelonc.github.io/malware/2026/11/30/malware-cryptography-48.html",
           "author": null,
           "description": "﷽",
@@ -16438,6 +16493,16 @@
       "feedUrl": "https://pentesterlab.com/blog/feed",
       "siteUrl": "https://pentesterlab.com/blog",
       "articles": [
+        {
+          "id": "https://pentesterlab.com/blog/hacker-christmas-wishlist-2026",
+          "author": null,
+          "description": "Things they'll use\nLoop Quiet 2 or Switch 2 earplugs · $25 or $60\nLoop Quiet 2 · Loop Switch 2\n      \nMidori MD A5 notebook and a Jetstream pen · About $15–25 for the notebook\nMidori MD Notebook · Uni Jetstream RT 0.7 mm\n      \nYubiKey · From about $29\nYubico Security Key series · Daybreak hardware key requirements\n      \niFixit Mako Driver Kit · $40\niFixit Mako Driver Kit\n      \nVictorinox Super Tinker or Leatherman Wave Plus · From about $40\nVictorinox Super Tinker · Leatherman Wave Plus\n      \nCovert Instruments Genesis · $25\nCovert Instruments Genesis\n      \nAnker Nano 10K power bank with retractable USB-C cable · About $60\nAnker Nano 10K 45W\n      \nGORUCK Bullet or GR1 · About $175–400\nGORUCK Bullet · GORUCK GR1\n      \nBose QuietComfort Headphones (2nd Gen) · About $350\nBose QuietComfort Headphones\n      \nBooks and hacker history\nPhrack 71 or 72, in print · Check Lulu for pricing\nPhrack 71 · Phrack 72\n      \nThe Secret Life of Circuits · About $40\nThe Secret Life of Circuits\n      \nBuild a Large Language Model (From Scratch) · About $50–60\nBuild a Large Language Model (From Scratch)\n      \nEvasion Engineering · About $60\nEvasion Engineering\n      \nFuzzing Android · About $70\nFuzzing Android\n      \nTraining, conference tickets and PentesterLab swag\nA security conference ticket · Varies by event\nFind a BSides event · DEF CON\n      \nPentesterLab PRO · About $20/month or $200/year\nPentesterLab PRO\n      \nA PentesterLab mug or T-shirt · About $11–23\nRead Code - Receive Bug! mug. We also have it on a T-shirt if they've already got too many mugs. And if they've watched Hackers enough times to quote it, get them the Copy the Garbage File mug and see how long it takes them to explain the reference.\n      \nPentesterLab store",
+          "link": "https://pentesterlab.com/blog/hacker-christmas-wishlist-2026",
+          "publishedOn": "2026-12-08T00:00:00.000Z",
+          "wordCount": 2628,
+          "title": "The PentesterLab Hacker Christmas Wishlist 2026",
+          "imageUrl": "https://pentesterlab.com/blog/hacker-christmas-wishlist-2026/thumbnail"
+        },
         {
           "id": "https://pentesterlab.com/blog/who-gets-to-read-your-prompts",
           "author": null,
