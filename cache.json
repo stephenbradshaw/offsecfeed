@@ -6,6 +6,26 @@
       "siteUrl": null,
       "articles": [
         {
+          "id": "https://specterops.io/?p=31393",
+          "author": "Valdemar Carøe",
+          "description": "TL;DR: HashiCorp Vault is commonly treated as a secure place to store secrets, but modern Vault deployments do much more than return values from a key-value store. They generate cloud and database credentials, issue certificates, sign data, decrypt ciphertext, map external identities, and mint authentication material. We built an OpenHound extension for HashiCorp Vault, to […]\nThe post Introducing Attack Path Management for HashiCorp Vault appeared first on SpecterOps.",
+          "link": "https://specterops.io/blog/2026/12/08/introducing-attack-path-management-for-hashicorp-vault/",
+          "publishedOn": "2026-12-08T13:00:00.000Z",
+          "wordCount": 5387,
+          "title": "Introducing Attack Path Management for HashiCorp Vault",
+          "imageUrl": "https://specterops.io/wp-content/uploads/sites/3/2026/12/Blog-featured-image-–Hashicorp.png"
+        },
+        {
+          "id": "https://specterops.io/?p=31610",
+          "author": "Garrett Foster",
+          "description": "TL;DR: Last year we documented six PingOne abuse primitives. The PingOne extension (beta) shows where they exist in your own tenant and answers a more useful question: if an adversary controls a PingOne identity, role, or application, what can they reach? That includes help desk roles that can reset a Tier Zero administrator’s password, groups […]\nThe post Introducing the OpenGraph PingOne Extension appeared first on SpecterOps.",
+          "link": "https://specterops.io/blog/2026/12/08/introducing-the-opengraph-pingone-extension/",
+          "publishedOn": "2026-12-08T13:00:00.000Z",
+          "wordCount": 5452,
+          "title": "Introducing the OpenGraph PingOne Extension",
+          "imageUrl": "https://specterops.io/wp-content/uploads/sites/3/2026/12/Blog-featured-image-–PingOne.png"
+        },
+        {
           "id": "https://specterops.io/?p=31544",
           "author": "Daniel Heinsen",
           "description": "The AWS extension is now generally available on the BloodHound platform. Its beta surfaced a recurring lesson: cloud risk is not always obvious, in fact it’s often very complicated. The attack paths that an adversary may take are often the culmination of external trusts, layers of complicated policies, and a web of account trust relationships […]\nThe post What AWS Beta Customers Found: Complicated Permissions and Attack Paths in Plain Sight appeared first on SpecterOps.",
@@ -74,6 +94,16 @@
       "feedUrl": "https://portswigger.net/research/rss",
       "siteUrl": "https://portswigger.net/research",
       "articles": [
+        {
+          "id": "racing-past-https-first",
+          "author": null,
+          "description": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh",
+          "link": "https://portswigger.net/research/racing-past-https-first",
+          "publishedOn": "2026-12-08T14:28:00.000Z",
+          "wordCount": 1584,
+          "title": "Racing past HTTPS-First",
+          "imageUrl": "https://portswigger.net/cms/images/98/5c/8d08-twittercard-racing-post-twitter.png"
+        },
         {
           "id": "hypertext-mischief-language",
           "author": null,
@@ -342,6 +372,17 @@
       "siteUrl": "https://www.thezdi.com/blog/",
       "articles": [
         {
+          "id": "5894c269e4fcb5e65a1ed623:58a5b38cb3db2bd67b608658:6b184d7705300828e4d605f2",
+          "author": "Dustin Childs",
+          "description": "The final month of 2026, and Microsoft and Adobe have released what we hope will be their last security patches for the year. This will also be my last patch blog – in this format. Starting next month, this blog will provide a more visual guide to the patch releases. With the onslaught on bugs month after month, I feel this new format provides you with the critical information you need in a timelier manner. And no more 1,300-line tables! If you’d rather watch the full video recap covering the entire release, you can check it out here:\nAdobe Patches for December 2026\nFor the first part of the December release, Adobe released 10 bulletins addressing 116 unique CVEs in Adobe ColdFusion, Acrobat Reader, Experience Manager Forms, Illustrator, Dreamweaver, InDesign, Bridge, InCopy, Commerce, and…",
+          "link": "https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review",
+          "publishedOn": "2026-12-08T19:38:38.000Z",
+          "wordCount": null,
+          "title": "The December 2026 Security Update Review",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "5894c269e4fcb5e65a1ed623:58a5b38cb3db2bd67b608658:6afc8af3c5d2263869d154cd",
           "author": "Nitesh Surana",
           "description": "Local LLM inference is seeing adoption in default developer workflows, and the tooling that serves those models now ships inside products developers already trust. One of those is Docker Model Runner (DMR), the feature in Docker Desktop that pulls, runs, and serves models locally. In November 2025, we reported ZDI-26-150 / CVE-2026-28400, a denial-of-service (on macOS) stemming from an unauthenticated argument-injection vulnerability in DMR. A container created with the default set of privileges could overwrite and corrupt the Docker Desktop VM’s data disk. Further analysis, under non-default configurations, turned the same primitive into arbitrary code execution on the host, on both macOS and Windows.\nIn this post, we walk through the full chain: the argument-injection primitive, the host…",
@@ -369,7 +410,18 @@
       "title": "Winsider Seminars & Solutions Inc.",
       "feedUrl": "https://windows-internals.com/feed/",
       "siteUrl": "https://windows-internals.com",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://windows-internals.com/?p=557968",
+          "author": "Yarden Shafir",
+          "description": "When I initially wrote this blog post there was no public information available on outside in protection. By the time of release, this blog post was published about it (probably a sign that I should edit a bit faster). There is some overlap in the content, obviously, but I still feel like this post is […]",
+          "link": "https://windows-internals.com/outside-in-protection-application-security-in-the-ai-era/?utm_source=rss&utm_medium=rss&utm_campaign=outside-in-protection-application-security-in-the-ai-era",
+          "publishedOn": "2026-12-08T21:13:25.000Z",
+          "wordCount": 8394,
+          "title": "Outside In Protection: Application Security in the AI Era",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "Alexander Popov",
@@ -13998,6 +14050,16 @@
       "siteUrl": "https://blog.trailofbits.com/",
       "articles": [
         {
+          "id": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+          "author": null,
+          "description": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation. We created the playbook using lessons we’ve learned from our work on Patch the Planet, which has produced over 500 merged fixes for critical open-source software like PHP, Node.js, SQLite, and OpenSSL. At its core are plugins that streamline the essential workflows involved in patching: reproducing bugs, proving repairs, checking for regressions, and packaging evidence for reviewers.\nBefore you start, do the following:\nApply for Daybreak access. Choose one confirmed or suspected bug from your backlog to use with this workflow as a star…",
+          "link": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+          "publishedOn": "2026-12-08T12:00:00.000Z",
+          "wordCount": 1718,
+          "title": "A patching playbook built from 500+ merged fixes",
+          "imageUrl": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/blog-banner-ptp-dither-dark.png"
+        },
+        {
           "id": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
           "author": null,
           "description": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for those deploying ML-KEM, ML-DSA, or FN-DSA. This FAQ explains our reasoning.\nUnderstanding the results\nWhat happened?\nAnthropic announced quantum algorithms that it claims can more efficiently solve abstract lattice cryptography problems that cryptographers previously believed were hard. Systems based on these problems are already deployed, so the new algorithms have cryptographers concerned about their quantum security. The results are asymptotic, meaning they improve performance…",
@@ -14449,6 +14511,26 @@
       "feedUrl": "https://bishopfox.com/feeds/blog.rss",
       "siteUrl": "https://bishopfox.com/",
       "articles": [
+        {
+          "id": "https://bishopfox.com/blog/arista-next-generation-firewall-17-5-0",
+          "author": null,
+          "description": "Bishop Fox identified five vulnerabilities in Arista Next Generation Firewall 17.5.0. Chained together, they let an unprivileged account with Reports access execute arbitrary commands as root, and one bypasses an earlier fix. Update to 17.5.1 and restrict web interface access to trusted networks.",
+          "link": "https://bishopfox.com/blog/arista-next-generation-firewall-17-5-0",
+          "publishedOn": "2026-12-08T08:00:00.000Z",
+          "wordCount": 6160,
+          "title": "Arista Next Generation Firewall | 17.5.0",
+          "imageUrl": "https://assets.bishopfox.com/prod-1437/Icons/Advisory_Arista-Next-Generation-Firewall-17.5.0.png"
+        },
+        {
+          "id": "https://bishopfox.com/blog/another-look-at-arista-next-generation-firewall",
+          "author": null,
+          "description": "A Reports account meant only to view graphs can take over an Arista Next Generation Firewall. Bishop Fox walks through how an overly permissive RPC mechanism, a captive portal path traversal, and a DaemonManager flaw chain into root code execution, and why hardening moves bugs around.",
+          "link": "https://bishopfox.com/blog/another-look-at-arista-next-generation-firewall",
+          "publishedOn": "2026-12-08T08:00:00.000Z",
+          "wordCount": 5970,
+          "title": "Another Look at Arista Next Generation Firewall",
+          "imageUrl": "https://assets.bishopfox.com/prod-1437/Icons/_1200x630_crop_center-center_82_none/Blog_Another-Look-Arista-Next-Generation-Firewall.png?mtime=1796774706"
+        },
         {
           "id": "https://bishopfox.com/blog/fund-fix-kill-in-2027",
           "author": null,
@@ -15624,6 +15706,21 @@
       "siteUrl": "https://www.elastic.co/security-labs",
       "articles": [
         {
+          "id": "machine-learning-threat-detection",
+          "author": "Kirti Sodhi",
+          "description": "Elastic Security has seven prebuilt integrations for machine learning threat detection, 60 detection rules behind them, and no training data for you to supply.",
+          "link": "https://www.elastic.co/security-labs/blog/machine-learning-threat-detection",
+          "publishedOn": "2026-12-08T09:59:15.000Z",
+          "wordCount": 31164,
+          "title": "Machine learning threat detection in Elastic Security",
+          "enclosure": {
+            "url": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/bltd98e7464f17cd7bc/6b17d51e0a2a2afb2baba77c/image17.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/bltd98e7464f17cd7bc/6b17d51e0a2a2afb2baba77c/image17.png"
+        },
+        {
           "id": "github-threat-detection-identity-tokens-cicd",
           "author": "Bryan Porras Blanch",
           "description": "Elastic Security now ships 50 GitHub threat detection rules. They flag disabled MFA, tokens cloning repositories from unfamiliar networks, and deleted Actions runs. Each alert looks minor alone, so an ES|QL query groups them into one investigation.",
@@ -15929,16 +16026,6 @@
           "wordCount": 2058,
           "title": "What happens when TCC gets bypassed? A look at Music.app race conditions",
           "imageUrl": "https://media.jamf.com/images/news/2026/music-app-race-conditions-tcc-bypass.webp?h=400&q=80&w=700"
-        },
-        {
-          "id": "https://www.jamf.com/blog/okta-jamf-ai-agent-governance-identity-device/",
-          "author": null,
-          "description": "Okta and Jamf announced controls for AI agents: Okta governs identity and runtime access, and Jamf secures the device.",
-          "link": "https://www.jamf.com/blog/okta-jamf-ai-agent-governance-identity-device/",
-          "publishedOn": "2026-11-09T20:06:00.000Z",
-          "wordCount": 2375,
-          "title": "Verify the agent, secure the device: a closer look at governing AI end to end with Jamf and Okta",
-          "imageUrl": "https://media.jamf.com/images/news/2026/okta-jamf-ai-agent-governance-identity-device.webp?h=400&q=80&w=700"
         }
       ]
     },
@@ -16014,6 +16101,21 @@
       "feedUrl": "https://www.wiz.io/feed/rss.xml",
       "siteUrl": "https://www.wiz.io",
       "articles": [
+        {
+          "id": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+          "author": "Wiz Team",
+          "description": "New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks.",
+          "link": "https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways",
+          "publishedOn": "2026-12-08T14:30:03.000Z",
+          "wordCount": 29596,
+          "title": "What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability",
+          "enclosure": {
+            "url": "https://www.datocms-assets.com/75231/1796336468-group-1000004489.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://www.datocms-assets.com/75231/1796336468-group-1000004489.png"
+        },
         {
           "id": "https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience",
           "author": "Rodman Ramezanian",
@@ -16403,21 +16505,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://www.datocms-assets.com/75231/1794237871-ismap-blog-image.png"
-        },
-        {
-          "id": "https://www.wiz.io/blog/qubole-cross-account-access-abused-in-the-wild",
-          "author": "Zack Morrow",
-          "description": "A threat actor used IAM credentials from Qubole's AWS account to assume integration roles in customer AWS environments. Here's what we observed and how to hunt for it.",
-          "link": "https://www.wiz.io/blog/qubole-cross-account-access-abused-in-the-wild",
-          "publishedOn": "2026-11-09T14:56:32.000Z",
-          "wordCount": 27928,
-          "title": "Trusted by Default: Qubole Cross-Account Access Abused in the Wild",
-          "enclosure": {
-            "url": "https://www.datocms-assets.com/75231/1794234152-2.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "https://www.datocms-assets.com/75231/1794234152-2.png"
         }
       ]
     },

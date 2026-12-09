@@ -2,10 +2,116 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://stephenbradshaw.github.io/offsecfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-08T09:00:23.340Z</updated>
+    <updated>2026-12-09T08:32:48.572Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://stephenbradshaw.github.io/offsecfeed/index.html"/>
     <link rel="self" href="https://stephenbradshaw.github.io/offsecfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Outside In Protection: Application Security in the AI Era]]></title>
+        <id>https://windows-internals.com/?p=557968</id>
+        <link href="https://windows-internals.com/outside-in-protection-application-security-in-the-ai-era/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=outside-in-protection-application-security-in-the-ai-era"/>
+        <updated>2026-12-08T21:13:25.000Z</updated>
+        <summary type="html"><![CDATA[When I initially wrote this blog post there was no public information available on outside in protection. By the time of release, this blog post was published about it (probably a sign that I should edit a bit faster). There is some overlap in the content, obviously, but I still feel like this post is […]]]></summary>
+        <author>
+            <name>Yarden Shafir</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The December 2026 Security Update Review]]></title>
+        <id>5894c269e4fcb5e65a1ed623:58a5b38cb3db2bd67b608658:6b184d7705300828e4d605f2</id>
+        <link href="https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review"/>
+        <updated>2026-12-08T19:38:38.000Z</updated>
+        <summary type="html"><![CDATA[The final month of 2026, and Microsoft and Adobe have released what we hope will be their last security patches for the year. This will also be my last patch blog – in this format. Starting next month, this blog will provide a more visual guide to the patch releases. With the onslaught on bugs month after month, I feel this new format provides you with the critical information you need in a timelier manner. And no more 1,300-line tables! If you’d rather watch the full video recap covering the entire release, you can check it out here:
+Adobe Patches for December 2026
+For the first part of the December release, Adobe released 10 bulletins addressing 116 unique CVEs in Adobe ColdFusion, Acrobat Reader, Experience Manager Forms, Illustrator, Dreamweaver, InDesign, Bridge, InCopy, Commerce, and…]]></summary>
+        <author>
+            <name>Dustin Childs</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability]]></title>
+        <id>https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways</id>
+        <link href="https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways"/>
+        <updated>2026-12-08T14:30:03.000Z</updated>
+        <summary type="html"><![CDATA[New empirical telemetry from Wiz Research shows how AI has shifted external risk from known CVEs to broken business logic, missing auth checks, and internal data leaks.]]></summary>
+        <author>
+            <name>Wiz Team</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Racing past HTTPS-First]]></title>
+        <id>racing-past-https-first</id>
+        <link href="https://portswigger.net/research/racing-past-https-first"/>
+        <updated>2026-12-08T14:28:00.000Z</updated>
+        <summary type="html"><![CDATA[Solving "CORS vulnerability with trusted insecure protocols" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh]]></summary>
+        <author>
+            <name>PortSwigger Research</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing Attack Path Management for HashiCorp Vault]]></title>
+        <id>https://specterops.io/?p=31393</id>
+        <link href="https://specterops.io/blog/2026/12/08/introducing-attack-path-management-for-hashicorp-vault/"/>
+        <updated>2026-12-08T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[TL;DR: HashiCorp Vault is commonly treated as a secure place to store secrets, but modern Vault deployments do much more than return values from a key-value store. They generate cloud and database credentials, issue certificates, sign data, decrypt ciphertext, map external identities, and mint authentication material. We built an OpenHound extension for HashiCorp Vault, to […]
+The post Introducing Attack Path Management for HashiCorp Vault appeared first on SpecterOps.]]></summary>
+        <author>
+            <name>Valdemar Carøe</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing the OpenGraph PingOne Extension]]></title>
+        <id>https://specterops.io/?p=31610</id>
+        <link href="https://specterops.io/blog/2026/12/08/introducing-the-opengraph-pingone-extension/"/>
+        <updated>2026-12-08T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[TL;DR: Last year we documented six PingOne abuse primitives. The PingOne extension (beta) shows where they exist in your own tenant and answers a more useful question: if an adversary controls a PingOne identity, role, or application, what can they reach? That includes help desk roles that can reset a Tier Zero administrator’s password, groups […]
+The post Introducing the OpenGraph PingOne Extension appeared first on SpecterOps.]]></summary>
+        <author>
+            <name>Garrett Foster</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A patching playbook built from 500+ merged fixes]]></title>
+        <id>https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/</id>
+        <link href="https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/"/>
+        <updated>2026-12-08T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation. We created the playbook using lessons we’ve learned from our work on Patch the Planet, which has produced over 500 merged fixes for critical open-source software like PHP, Node.js, SQLite, and OpenSSL. At its core are plugins that streamline the essential workflows involved in patching: reproducing bugs, proving repairs, checking for regressions, and packaging evidence for reviewers.
+Before you start, do the following:
+Apply for Daybreak access. Choose one confirmed or suspected bug from your backlog to use with this workflow as a star…]]></summary>
+        <author>
+            <name>The Trail of Bits Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Machine learning threat detection in Elastic Security]]></title>
+        <id>machine-learning-threat-detection</id>
+        <link href="https://www.elastic.co/security-labs/blog/machine-learning-threat-detection"/>
+        <updated>2026-12-08T09:59:15.000Z</updated>
+        <summary type="html"><![CDATA[Elastic Security has seven prebuilt integrations for machine learning threat detection, 60 detection rules behind them, and no training data for you to supply.]]></summary>
+        <author>
+            <name>Kirti Sodhi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Arista Next Generation Firewall | 17.5.0]]></title>
+        <id>https://bishopfox.com/blog/arista-next-generation-firewall-17-5-0</id>
+        <link href="https://bishopfox.com/blog/arista-next-generation-firewall-17-5-0"/>
+        <updated>2026-12-08T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Bishop Fox identified five vulnerabilities in Arista Next Generation Firewall 17.5.0. Chained together, they let an unprivileged account with Reports access execute arbitrary commands as root, and one bypasses an earlier fix. Update to 17.5.1 and restrict web interface access to trusted networks.]]></summary>
+        <author>
+            <name>bishopfox.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Another Look at Arista Next Generation Firewall]]></title>
+        <id>https://bishopfox.com/blog/another-look-at-arista-next-generation-firewall</id>
+        <link href="https://bishopfox.com/blog/another-look-at-arista-next-generation-firewall"/>
+        <updated>2026-12-08T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A Reports account meant only to view graphs can take over an Arista Next Generation Firewall. Bishop Fox walks through how an overly permissive RPC mechanism, a captive portal path traversal, and a DaemonManager flaw chain into root code execution, and why hardening moves bugs around.]]></summary>
+        <author>
+            <name>bishopfox.com</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The PentesterLab Hacker Christmas Wishlist 2026]]></title>
         <id>https://pentesterlab.com/blog/hacker-christmas-wishlist-2026</id>
@@ -2267,26 +2373,6 @@ The post AI Pentesting: What Buyers Should Ask Vendors to Prove appeared first o
         <summary type="html"><![CDATA[﷽]]></summary>
         <author>
             <name>cocomelonc</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Verify the agent, secure the device: a closer look at governing AI end to end with Jamf and Okta]]></title>
-        <id>https://www.jamf.com/blog/okta-jamf-ai-agent-governance-identity-device/</id>
-        <link href="https://www.jamf.com/blog/okta-jamf-ai-agent-governance-identity-device/"/>
-        <updated>2026-11-09T20:06:00.000Z</updated>
-        <summary type="html"><![CDATA[Okta and Jamf announced controls for AI agents: Okta governs identity and runtime access, and Jamf secures the device.]]></summary>
-        <author>
-            <name>Jamf Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Trusted by Default: Qubole Cross-Account Access Abused in the Wild]]></title>
-        <id>https://www.wiz.io/blog/qubole-cross-account-access-abused-in-the-wild</id>
-        <link href="https://www.wiz.io/blog/qubole-cross-account-access-abused-in-the-wild"/>
-        <updated>2026-11-09T14:56:32.000Z</updated>
-        <summary type="html"><![CDATA[A threat actor used IAM credentials from Qubole's AWS account to assume integration roles in customer AWS environments. Here's what we observed and how to hunt for it.]]></summary>
-        <author>
-            <name>Zack Morrow</name>
         </author>
     </entry>
     <entry>
