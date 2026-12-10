@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://stephenbradshaw.github.io/offsecfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-09T08:32:48.572Z</updated>
+    <updated>2026-12-10T12:01:22.719Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://stephenbradshaw.github.io/offsecfeed/index.html"/>
     <link rel="self" href="https://stephenbradshaw.github.io/offsecfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[When the web shell never lands: Detecting NemesIIS and iis2bleed]]></title>
+        <id>nemesiis-iis2bleed-detection</id>
+        <link href="https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection"/>
+        <updated>2026-12-09T20:08:01.000Z</updated>
+        <summary type="html"><![CDATA[Two new ES|QL rules catch NemesIIS and iis2bleed exploit attempts in IIS access and error logs. IIS does not log the Range header that iis2bleed hides in, so we show you how to turn that on first.]]></summary>
+        <author>
+            <name>Ruben Groenewoud,Bryan Porras Blanch,Jonhnathan Ribeiro,Samir Bousseaden</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The NSA’s Advisory and What It Means for PQC Migration and European Digital Sovereignty]]></title>
+        <id>https://blog.nviso.eu/?p=28798</id>
+        <link href="https://blog.nviso.eu/2026/12/09/the-nsas-advisory-and-what-it-means-for-pqc-migration-and-european-digital-sovereignty/"/>
+        <updated>2026-12-09T15:42:28.000Z</updated>
+        <summary type="html"><![CDATA[Post-Quantum migration was already on the roadmap. An NSA advisory and a joint ONCD/CISA statement, both issued on December 2, 2026, turned the question from when to start into how quickly to move. Here is what the advisory says, what changed, what to do now, and what it means for Europe.]]></summary>
+        <author>
+            <name>Milan Velle</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX]]></title>
+        <id>https://www.wiz.io/blog/wiz-openvex</id>
+        <link href="https://www.wiz.io/blog/wiz-openvex"/>
+        <updated>2026-12-09T14:42:29.000Z</updated>
+        <summary type="html"><![CDATA[Software vendors can now share which vulnerabilities actually affect their products, and Wiz applies that answer automatically across every mutual customer.]]></summary>
+        <author>
+            <name>Aviram Ben Kalifa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know]]></title>
+        <id>https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability</id>
+        <link href="https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability"/>
+        <updated>2026-12-09T11:55:05.000Z</updated>
+        <summary type="html"><![CDATA[Detect and mitigate NemesIIS (CVE-2026-142748): A remote code execution vulnerability in Microsoft .NET Framework runtime compilation.]]></summary>
+        <author>
+            <name>Merav Bar</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Outside In Protection: Application Security in the AI Era]]></title>
         <id>https://windows-internals.com/?p=557968</id>
@@ -26,6 +66,17 @@ Adobe Patches for December 2026
 For the first part of the December release, Adobe released 10 bulletins addressing 116 unique CVEs in Adobe ColdFusion, Acrobat Reader, Experience Manager Forms, Illustrator, Dreamweaver, InDesign, Bridge, InCopy, Commerce, and…]]></summary>
         <author>
             <name>Dustin Childs</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[External Network Penetration Testing Methodology Explained]]></title>
+        <id>https://www.synack.com/?p=31780</id>
+        <link href="https://www.synack.com/blog/external-network-penetration-testing-methodology/"/>
+        <updated>2026-12-08T18:25:58.000Z</updated>
+        <summary type="html"><![CDATA[External network penetration testing follows a repeatable sequence: reconnaissance, active discovery, enumeration, vulnerability identification, validation and exploitation, post-exploitation assessment, and reporting. The recognized standards, NIST SP 800-115, PTES, and OSSTMM, differ mainly in how they group and label these phases, not in what a competent engagement performs. Standards cannot capture tester judgment, and you should understand that gap before evaluating any provider.
+The post External Network Penetration Testing Methodology Explained appeared first on Synack.]]></summary>
+        <author>
+            <name>Tim Nordvedt</name>
         </author>
     </entry>
     <entry>
@@ -2283,96 +2334,6 @@ The post A Decade of Evasion: Celebrating 10 Years of Outflank  appeared first 
 The post Honoring Veterans Means Opening Doors in Cybersecurity appeared first on Synack.]]></summary>
         <author>
             <name>Mark Kuhr</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The November 2026 Security Update Review]]></title>
-        <id>5894c269e4fcb5e65a1ed623:58a5b38cb3db2bd67b608658:6af35bb88f20d72b231b118a</id>
-        <link href="https://www.thezdi.com/blog/2026/11/10/the-november-2026-security-update-review"/>
-        <updated>2026-11-10T19:02:41.000Z</updated>
-        <summary type="html"><![CDATA[The penultimate month of 2026 bring with it the usual storm of patches from Microsoft and Adobe. I’ve been prototyping some new ways to display this data, but as always, I’m open to suggestions. Seriously – hit me up on Bluesky if you have any ideas.If you’d rather watch the full video recap covering the entire release, you can check it out here:
-Adobe Patches for November 2026
-For the first part of the November release, Adobe released nine bulletins addressing 110 unique CVEs in Adobe Connect, Experience Manager, After Effects, Audition, Dimension, Photoshop, Media Encoder, Premiere, and Content Credentials SDK.
-Here’s this month’s overview table:
-Adobe Patches for November 2026
-Bulletin IDProductCVE CountHighest SeverityHighest CVSSExploitedDeployment Priority
-
-
-APSB26-191Adobe Connect24…]]></summary>
-        <author>
-            <name>Dustin Childs</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sage: AI for Assumed-Breach Operations, Built Into Mythic]]></title>
-        <id>https://specterops.io/?p=30969</id>
-        <link href="https://specterops.io/blog/2026/11/10/sage-ai-for-assumed-breach-operations-built-into-mythic/"/>
-        <updated>2026-11-10T17:00:00.000Z</updated>
-        <summary type="html"><![CDATA[TL;DR: Sage is an open-source AI assistant that lives inside Mythic. You tell it what you’re trying to accomplish, it works out the commands across whichever Mythic agents you have, and every action waits for your approval before it reaches a target. It keeps the operation’s memory in BloodHound and in an Engagement State Ledger, […]
-The post Sage: AI for Assumed-Breach Operations, Built Into Mythic appeared first on SpecterOps.]]></summary>
-        <author>
-            <name>Russel Van Tuyl</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Evaluate AI Agent Cybersecurity Capabilities]]></title>
-        <id>https://www.wiz.io/blog/cyber-model-arena-ai-benchmark</id>
-        <link href="https://www.wiz.io/blog/cyber-model-arena-ai-benchmark"/>
-        <updated>2026-11-10T16:03:25.000Z</updated>
-        <summary type="html"><![CDATA[A tutorial for building a benchmark for offensive agents, based on how we built the Wiz Cyber Model Arena]]></summary>
-        <author>
-            <name>Jay Tenenbaum</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Pentesting: What Buyers Should Ask Vendors to Prove]]></title>
-        <id>https://www.synack.com/?p=31477</id>
-        <link href="https://www.synack.com/blog/ai-pentesting-vendor-evaluation/"/>
-        <updated>2026-11-10T16:00:47.000Z</updated>
-        <summary type="html"><![CDATA[Ask an AI pentesting vendor to prove what was tested, what its findings demonstrate, where human experts contribute, how testing is controlled and what supports its performance claims. The answers should help you decide whether the testing will produce evidence your security team can use. As a CMO, I believe we have a responsibility to […]
-The post AI Pentesting: What Buyers Should Ask Vendors to Prove appeared first on Synack.]]></summary>
-        <author>
-            <name>Angela Heindl-Schober</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Security Assessment: A Six-Step Full-Stack Evaluation Standard]]></title>
-        <id>https://bishopfox.com/blog/ai-security-assessment-six-step-full-stack-evaluation-standard</id>
-        <link href="https://bishopfox.com/blog/ai-security-assessment-six-step-full-stack-evaluation-standard"/>
-        <updated>2026-11-10T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Many AI security assessments are automated scans or checklist audits that miss where serious risk lives: where model outputs become database queries, API calls, and agent actions. This post lays out a six-step full-stack standard that proves exploit chains and delivers structural fixes.]]></summary>
-        <author>
-            <name>bishopfox.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wiz and ISMAP: Building the Foundation for Japan's Public Sector]]></title>
-        <id>https://www.wiz.io/blog/wiz-and-ismap-for-japan-public-sector</id>
-        <link href="https://www.wiz.io/blog/wiz-and-ismap-for-japan-public-sector"/>
-        <updated>2026-11-10T13:48:36.000Z</updated>
-        <summary type="html"><![CDATA[A transparent look at our gap assessment, our ISO alignment, and our plan to earn a spot on Japan's government cloud service list]]></summary>
-        <author>
-            <name>Zlatko Unger</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beyond the compiler: Making IBM i run modified native code - Program Validation Value]]></title>
-        <id>https://blog.silentsignal.eu/2026/11/10/Beyond-the-compiler-Making-IBM-i-run-modified-native-code-PVV/</id>
-        <link href="https://blog.silentsignal.eu/2026/11/10/Beyond-the-compiler-Making-IBM-i-run-modified-native-code-PVV/"/>
-        <updated>2026-11-10T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Why this matters]]></summary>
-        <author>
-            <name>Silent Signal Techblog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Malware development trick 70: Hardware breakpoint process injection. Simple C example]]></title>
-        <id>https://cocomelonc.github.io/malware/2026/11/10/malware-tricks-70.html</id>
-        <link href="https://cocomelonc.github.io/malware/2026/11/10/malware-tricks-70.html"/>
-        <updated>2026-11-10T01:00:00.000Z</updated>
-        <summary type="html"><![CDATA[﷽]]></summary>
-        <author>
-            <name>cocomelonc</name>
         </author>
     </entry>
     <entry>
