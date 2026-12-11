@@ -85,6 +85,16 @@
       "siteUrl": "https://portswigger.net/research",
       "articles": [
         {
+          "id": "dom-invader-v3",
+          "author": null,
+          "description": "The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place of the original. Everything the original",
+          "link": "https://portswigger.net/research/dom-invader-v3",
+          "publishedOn": "2026-12-11T11:02:56.000Z",
+          "wordCount": 3449,
+          "title": "DOM Invader v3",
+          "imageUrl": "https://portswigger.net/cms/images/aa/d8/264f-twittercard-dom-invader-v3-twitter.png"
+        },
+        {
           "id": "racing-past-https-first",
           "author": null,
           "description": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh",
@@ -123,16 +133,6 @@
           "wordCount": 2275,
           "title": "Achieving the impossible: XSS in innerHTML without equals",
           "imageUrl": "https://portswigger.net/cms/images/34/15/5aee-twittercard-impossible-lab-twitter.png"
-        },
-        {
-          "id": "blind-trust-stealing-credentials-through-csp",
-          "author": null,
-          "description": "Content Security Policy is supposed to be the safety net that stops an HTML injection from turning into XSS. Usually it works. But sometimes it doesn't, because the policy allows-lists a domain that h",
-          "link": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
-          "publishedOn": "2026-11-11T14:26:01.000Z",
-          "wordCount": 1876,
-          "title": "Blind trust: stealing credentials through CSP",
-          "imageUrl": "https://portswigger.net/cms/images/33/a6/a35b-twittercard-bypassing-csp-twitter.png"
         }
       ]
     },
@@ -141,6 +141,16 @@
       "feedUrl": "https://googleprojectzero.blogspot.com/feeds/posts/default",
       "siteUrl": "https://projectzero.google/",
       "articles": [
+        {
+          "id": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+          "author": null,
+          "description": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have trouble verifying vulnerability hypotheses. These codebases are often dense, and constructing an input that reaches a target branch can take hours and thousands of lines of code. To improve testability, we experimented with using agents to build two sets of tools for these types of binary targets: Synthesizers for these complex binary formats that can output syntactically valid but semantically invalid bitstreams, and package the synthesizer libraries behind simple APIs. Fuzzers that can decode and lift bitstreams to an intermediate language, that can then be mutated and lowered back into the bitstream, creating output that is syntactically valid and that can be both semantically valid and invalid.",
+          "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+          "publishedOn": "2026-12-10T08:00:00.000Z",
+          "wordCount": 4062,
+          "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+          "imageUrl": "https://projectzero.google/images/preview_image.png"
+        },
         {
           "id": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
           "author": null,
@@ -13967,6 +13977,16 @@
       "siteUrl": "https://blog.doyensec.com/atom.xml",
       "articles": [
         {
+          "id": "https://blog.doyensec.com/2026/12/10/glucose_intro.html",
+          "author": null,
+          "description": ".responsive-iframe {\n    width: 100%;\n    max-width: 700px;      /* Stops growing past 800px on large screens */\n    aspect-ratio: 16 / 9;  /* Automatically scales height to maintain widescreen */\n    height: auto;          /* Overrides any default iframe height attribute */\n    border: 0;\n    display: block;\n  }\n\n\n\n\n\nThere are now many brands producing these devices on a large scale, and people can choose between them based on features, OS support, convenience, and pricing. However, not many people actually consider security a key factor when buying them at the pharmacy.\nAt Doyensec, we picked up four models from different vendors to assess their security posture and check if (similarly to IoT) the “S” in CGM stands for security, or if their status as medical devices means their manufactu…",
+          "link": "https://blog.doyensec.com/2026/12/10/glucose_intro.html",
+          "publishedOn": "2026-12-09T23:00:00.000Z",
+          "wordCount": 2987,
+          "title": "Glucose in the Air: Introduction to CGM Security",
+          "imageUrl": null
+        },
+        {
           "id": "https://blog.doyensec.com/2026/11/30/oneplus-session-takeover.html",
           "author": null,
           "description": "Incipit\nBug bounty initiatives can be a useful tool for companies to source security research focused on their products and get ahead of attackers. From a security researcher’s perspective, it’s a great way to gain experience and contribute to the overall security of the Internet and the products we use every day. However, for the system to work, both parties need to adhere to certain unspoken rules. Researchers should coordinate the disclosure, while vendors need to ensure reasonably and timely responses to reports, bug fixes and transparent disclosure. The problem arises when part of this process breaks down: what should a researcher do with knowledge of an unfixed vulnerability when the vendor repeatedly fails to provide a remediation timeline? We believe that, after a reasonable disclo…",
@@ -13974,16 +13994,6 @@
           "publishedOn": "2026-11-29T23:00:00.000Z",
           "wordCount": 2581,
           "title": "Preinstalled but Not Safe. OnePlus OEM App Session Takeover Vulnerability",
-          "imageUrl": null
-        },
-        {
-          "id": "https://blog.doyensec.com/2026/11/12/protospector.html",
-          "author": null,
-          "description": "Testing protocol buffers over HTTP can be a notoriously tedious process. Today, we’re excited to announce ProtoSpector, a Burp Suite extension designed to seamlessly decode and encode Protocol Buffer messages on the fly.\nBy eliminating the need to constantly switch to external tools or instrumented browser applications, ProtoSpector dramatically accelerates your testing workflow. Whether you want to import an existing Protobuf schema or reverse-engineer descriptors from scratch, this extension gives you the full capability to analyze, tamper with, and test gRPC traffic directly within Burp.\nFeatures\n🔄 Intelligent Message Decoding & Encoding\nThe extension automatically detects supported Protobuf content types and adds a ProtoSpector tab to the request view.\nTwo testing approaches are suppo…",
-          "link": "https://blog.doyensec.com/2026/11/12/protospector.html",
-          "publishedOn": "2026-11-11T23:00:00.000Z",
-          "wordCount": 1887,
-          "title": "Introducing ProtoSpector: A Burp Suite Extension for Analyzing, Tampering With, and Testing Protobuf and gRPC Traffic",
           "imageUrl": null
         }
       ]
@@ -14017,6 +14027,16 @@
       "feedUrl": "https://blog.trailofbits.com/feed/",
       "siteUrl": "https://blog.trailofbits.com/",
       "articles": [
+        {
+          "id": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+          "author": null,
+          "description": "Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests. We consider these vulnerabilities to be a severe risk, as about 3,000 packages depend on orjson directly and 17,000 depend on it indirectly; the library is downloaded around eight million times per day.\nThere is no patched upstream release of orjson. Despite repeated outreach attempts, the maintainer did not acknowledge or fix these vulnerabilities. Starting on August 6, 2026, Trail of Bits reached out to the maintainer twice, and O…",
+          "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+          "publishedOn": "2026-12-10T12:00:00.000Z",
+          "wordCount": 1815,
+          "title": "Unpatched critical vulnerabilities in orjson",
+          "imageUrl": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/unpatched-critical-vulnerabilities-in-orjson-image-1.png"
+        },
         {
           "id": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
           "author": null,
@@ -14558,16 +14578,6 @@
           "wordCount": 3733,
           "title": "Inside Cirro: Enumeration as a Restricted Guest",
           "imageUrl": "https://assets.bishopfox.com/prod-1437/Icons/_1200x630_crop_center-center_82_none/Blog_Inside-Cirro-Enumeration-Restricted-Guest.png?mtime=1794527114"
-        },
-        {
-          "id": "https://bishopfox.com/blog/proofpoint-itm-4-4-3-148-5-0-1",
-          "author": null,
-          "description": "A standard user on a Mac running the Proofpoint ITM agent can gain root by creating a file with a crafted name in a OneDrive-managed folder. Bishop Fox breaks down how the File Activity Monitor builds shell commands from filenames, the additional attack paths, and what defenders should do.",
-          "link": "https://bishopfox.com/blog/proofpoint-itm-4-4-3-148-5-0-1",
-          "publishedOn": "2026-11-11T14:00:00.000Z",
-          "wordCount": 2756,
-          "title": "Proofpoint ITM | 4.4.3.148–5.0.1",
-          "imageUrl": "https://assets.bishopfox.com/prod-1437/Icons/_1200x630_crop_center-center_82_none/Advisory_Proofpoint-ITM-4.4.3.148–5.0.1.png?mtime=1794422617"
         }
       ]
     },
@@ -14576,6 +14586,16 @@
       "feedUrl": "https://www.synack.com/blog/feed/",
       "siteUrl": "https://www.synack.com/",
       "articles": [
+        {
+          "id": "https://www.synack.com/?p=31804",
+          "author": "Angela Heindl-Schober",
+          "description": "Ask who has tried to break the AI applications you already run in production. An AI feature is still an application, so its security depends on the models, prompts, data, tools, APIs, identities, and business logic around it. AI application security testing assesses whether an adversary can turn weaknesses in that system into unauthorized access, data exposure, or unintended actions. This article explains what changes after launch, what a test should cover, and why validation must continue.\nThe post Your AI Applications Are in Production. Has Anyone Tried to Break Them? appeared first on Synack.",
+          "link": "https://www.synack.com/blog/ai-application-security-testing/",
+          "publishedOn": "2026-12-10T16:34:30.000Z",
+          "wordCount": 5088,
+          "title": "Your AI Applications Are in Production. Has Anyone Tried to Break Them?",
+          "imageUrl": "https://www.synack.com/wp-content/uploads/2026/12/synack-your-ai-applications-production-og.webp"
+        },
         {
           "id": "https://www.synack.com/?p=31780",
           "author": "Tim Nordvedt",
@@ -14665,16 +14685,6 @@
           "wordCount": 5119,
           "title": "SaaS Penetration Testing: What Enterprise Buyers Pay and Why",
           "imageUrl": "https://www.synack.com/wp-content/uploads/2026/11/synack_saas_penetration_testing_og.webp"
-        },
-        {
-          "id": "https://www.synack.com/?p=31500",
-          "author": "Mark Kuhr",
-          "description": "Military job titles rarely map neatly to cybersecurity roles, but the work behind them often builds skills that matter in offensive security. Mark Kuhr explains how security leaders can evaluate veteran experience through specific questions, bounded exercises, and concrete mentorship. He also offers practical steps for veterans exploring a path into the field.\nThe post Honoring Veterans Means Opening Doors in Cybersecurity appeared first on Synack.",
-          "link": "https://www.synack.com/blog/veterans-in-cybersecurity/",
-          "publishedOn": "2026-11-11T08:53:00.000Z",
-          "wordCount": 4928,
-          "title": "Honoring Veterans Means Opening Doors in Cybersecurity",
-          "imageUrl": "https://www.synack.com/wp-content/uploads/2026/11/mark-veterans-cybersecurity-og.png"
         }
       ]
     },
@@ -14688,18 +14698,7 @@
       "title": "Outflank Blog | Outflank",
       "feedUrl": "https://outflank.nl/blog/feed/",
       "siteUrl": "https://www.outflank.nl/blog/",
-      "articles": [
-        {
-          "id": "https://www.outflank.nl/?p=6568",
-          "author": "Marc Smeets",
-          "description": "Outflank turned ten this year and we’re celebrating by sharing our journey and giving away swag you can’t buy anywhere. \nOutflank started in 2016, when Cobalt Strike was still only a few years old, BOFs did not exist yet, EDRs were just AVs with a fancy name and the same easy bypasses, and generative AI was firmly science fiction.  \nAt the very beginning, we had no polished website, no elaborate launch campaign, and barely even a company name. What we did have was a four-headed team eager to kick ass, an email address, enough red-team work to keep us very busy and a temporary ‘coming soon’ website with nothing more than just a red hoodie stock photo. \nThat temporary page was intended to be there for ‘just a few weeks’. It stayed up for nearly a year as we were simply focused on client work.\n\nRead full post\nThe post A Decade of Evasion: Celebrating 10 Years of Outflank  appeared first on Outflank.",
-          "link": "https://www.outflank.nl/blog/2026/11/11/a-decade-of-evasion-celebrating-10-years-of-outflank/",
-          "publishedOn": "2026-11-11T17:38:46.000Z",
-          "wordCount": 4056,
-          "title": "A Decade of Evasion: Celebrating 10 Years of Outflank",
-          "imageUrl": "https://www.outflank.nl/wp-content/uploads/2026/11/image-2.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "IFCR - Medium",
@@ -15649,18 +15648,7 @@
       "title": "Outflank Blog | Outflank",
       "feedUrl": "https://www.outflank.nl/blog/feed/",
       "siteUrl": "https://www.outflank.nl/blog/",
-      "articles": [
-        {
-          "id": "https://www.outflank.nl/?p=6568",
-          "author": "Marc Smeets",
-          "description": "Outflank turned ten this year and we’re celebrating by sharing our journey and giving away swag you can’t buy anywhere. \nOutflank started in 2016, when Cobalt Strike was still only a few years old, BOFs did not exist yet, EDRs were just AVs with a fancy name and the same easy bypasses, and generative AI was firmly science fiction.  \nAt the very beginning, we had no polished website, no elaborate launch campaign, and barely even a company name. What we did have was a four-headed team eager to kick ass, an email address, enough red-team work to keep us very busy and a temporary ‘coming soon’ website with nothing more than just a red hoodie stock photo. \nThat temporary page was intended to be there for ‘just a few weeks’. It stayed up for nearly a year as we were simply focused on client work.\n\nRead full post\nThe post A Decade of Evasion: Celebrating 10 Years of Outflank  appeared first on Outflank.",
-          "link": "https://www.outflank.nl/blog/2026/11/11/a-decade-of-evasion-celebrating-10-years-of-outflank/",
-          "publishedOn": "2026-11-11T17:38:46.000Z",
-          "wordCount": 4056,
-          "title": "A Decade of Evasion: Celebrating 10 Years of Outflank",
-          "imageUrl": "https://www.outflank.nl/wp-content/uploads/2026/11/image-2.png"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "The Red Canary Blog: Information Security Insights",
@@ -15673,6 +15661,36 @@
       "feedUrl": "https://www.elastic.co/security-labs/rss/feed.xml",
       "siteUrl": "https://www.elastic.co/security-labs",
       "articles": [
+        {
+          "id": "nemesiis-post-exploitation-hunting-iis",
+          "author": "Ruben Groenewoud,Bryan Porras Blanch,Jonhnathan Ribeiro,Samir Bousseaden",
+          "description": "Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.",
+          "link": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+          "publishedOn": "2026-12-10T20:00:00.000Z",
+          "wordCount": 28864,
+          "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+          "enclosure": {
+            "url": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9598c27b09c95680/6b1aff01fd9e17229dc403e5/nemesiis.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9598c27b09c95680/6b1aff01fd9e17229dc403e5/nemesiis.png"
+        },
+        {
+          "id": "phantompulse-blockchain-c2-powershell",
+          "author": "Salim Bitam",
+          "description": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.",
+          "link": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
+          "publishedOn": "2026-12-10T10:48:14.000Z",
+          "wordCount": 32869,
+          "title": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
+          "enclosure": {
+            "url": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt35e6f32807a20ead/6b1a83a39aa3c17caec5f2f8/image1.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt35e6f32807a20ead/6b1a83a39aa3c17caec5f2f8/image1.png"
+        },
         {
           "id": "nemesiis-iis2bleed-detection",
           "author": "Ruben Groenewoud,Bryan Porras Blanch,Jonhnathan Ribeiro,Samir Bousseaden",
@@ -15921,6 +15939,16 @@
       "siteUrl": "https://www.jamf.com/blog/",
       "articles": [
         {
+          "id": "https://www.jamf.com/blog/mac-onboarding-digital-employee-experience/",
+          "author": null,
+          "description": "Onboarding is where the digital employee experience begins. Ready devices, apps and access give new hires a faster, smoother start.",
+          "link": "https://www.jamf.com/blog/mac-onboarding-digital-employee-experience/",
+          "publishedOn": "2026-12-07T22:01:00.000Z",
+          "wordCount": 1839,
+          "title": "Mac onboarding: where the digital employee experience begins",
+          "imageUrl": "https://media.jamf.com/images/news/2026/mac-onboarding-digital-employee-experience.webp?h=400&q=80&w=700"
+        },
+        {
           "id": "https://www.jamf.com/blog/ai-governance-visibility-devices-users/",
           "author": null,
           "description": "AI Visibility in Jamf AI Governance lets IT and Security teams drill down from AI activity to the specific Mac, user and command line.",
@@ -16084,6 +16112,21 @@
       "feedUrl": "https://www.wiz.io/feed/rss.xml",
       "siteUrl": "https://www.wiz.io",
       "articles": [
+        {
+          "id": "https://www.wiz.io/blog/introducing-wiz-dev-companion",
+          "author": "Mike McGuire",
+          "description": "Wiz Dev Companion is now in public preview for Claude Code, Cursor, Copilot, and Codex. It checks the code your agent writes while the agent is writing it, so the agent can fix issues in the session before they can reach the pull request.",
+          "link": "https://www.wiz.io/blog/introducing-wiz-dev-companion",
+          "publishedOn": "2026-12-10T13:29:24.000Z",
+          "wordCount": 31451,
+          "title": "Meet Wiz Dev Companion, security that works inside your coding agent",
+          "enclosure": {
+            "url": "https://www.datocms-assets.com/75231/1796908422-dev-companion-2x-1.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://www.datocms-assets.com/75231/1796908422-dev-companion-2x-1.png"
+        },
         {
           "id": "https://www.wiz.io/blog/wiz-openvex",
           "author": "Aviram Ben Kalifa",
@@ -16473,21 +16516,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://www.datocms-assets.com/75231/1794493013-aspm3-copy-2x.png"
-        },
-        {
-          "id": "https://www.wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability",
-          "author": "Merav Bar",
-          "description": "Detect and mitigate CVE-2026-119618, a critical RCE vulnerability in Apache HTTP Server. According to Wiz data, 64% of cloud environments have resources vulnerable to CVE-2026-119618. Immediate patching is advised.",
-          "link": "https://www.wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability",
-          "publishedOn": "2026-11-11T19:49:10.000Z",
-          "wordCount": 24596,
-          "title": "Critical RCE Vulnerability in Apache HTTP Server: Everything You Need To Know",
-          "enclosure": {
-            "url": "https://www.datocms-assets.com/75231/1794425853-threat-update-kics-alert_custom.jpeg",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://www.datocms-assets.com/75231/1794425853-threat-update-kics-alert_custom.jpeg"
         }
       ]
     },

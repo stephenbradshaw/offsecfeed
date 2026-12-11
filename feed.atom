@@ -2,10 +2,106 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://stephenbradshaw.github.io/offsecfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-10T12:01:22.719Z</updated>
+    <updated>2026-12-11T12:47:44.352Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://stephenbradshaw.github.io/offsecfeed/index.html"/>
     <link rel="self" href="https://stephenbradshaw.github.io/offsecfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[DOM Invader v3]]></title>
+        <id>dom-invader-v3</id>
+        <link href="https://portswigger.net/research/dom-invader-v3"/>
+        <updated>2026-12-11T11:02:56.000Z</updated>
+        <summary type="html"><![CDATA[The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place of the original. Everything the original]]></summary>
+        <author>
+            <name>PortSwigger Research</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Beyond the exploit: Hunting NemesIIS post-exploitation in the wild]]></title>
+        <id>nemesiis-post-exploitation-hunting-iis</id>
+        <link href="https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis"/>
+        <updated>2026-12-10T20:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.]]></summary>
+        <author>
+            <name>Ruben Groenewoud,Bryan Porras Blanch,Jonhnathan Ribeiro,Samir Bousseaden</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Your AI Applications Are in Production. Has Anyone Tried to Break Them?]]></title>
+        <id>https://www.synack.com/?p=31804</id>
+        <link href="https://www.synack.com/blog/ai-application-security-testing/"/>
+        <updated>2026-12-10T16:34:30.000Z</updated>
+        <summary type="html"><![CDATA[Ask who has tried to break the AI applications you already run in production. An AI feature is still an application, so its security depends on the models, prompts, data, tools, APIs, identities, and business logic around it. AI application security testing assesses whether an adversary can turn weaknesses in that system into unauthorized access, data exposure, or unintended actions. This article explains what changes after launch, what a test should cover, and why validation must continue.
+The post Your AI Applications Are in Production. Has Anyone Tried to Break Them? appeared first on Synack.]]></summary>
+        <author>
+            <name>Angela Heindl-Schober</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meet Wiz Dev Companion, security that works inside your coding agent]]></title>
+        <id>https://www.wiz.io/blog/introducing-wiz-dev-companion</id>
+        <link href="https://www.wiz.io/blog/introducing-wiz-dev-companion"/>
+        <updated>2026-12-10T13:29:24.000Z</updated>
+        <summary type="html"><![CDATA[Wiz Dev Companion is now in public preview for Claude Code, Cursor, Copilot, and Codex. It checks the code your agent writes while the agent is writing it, so the agent can fix issues in the session before they can reach the pull request.]]></summary>
+        <author>
+            <name>Mike McGuire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unpatched critical vulnerabilities in orjson]]></title>
+        <id>https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/</id>
+        <link href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"/>
+        <updated>2026-12-10T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests. We consider these vulnerabilities to be a severe risk, as about 3,000 packages depend on orjson directly and 17,000 depend on it indirectly; the library is downloaded around eight million times per day.
+There is no patched upstream release of orjson. Despite repeated outreach attempts, the maintainer did not acknowledge or fix these vulnerabilities. Starting on August 6, 2026, Trail of Bits reached out to the maintainer twice, and O…]]></summary>
+        <author>
+            <name>The Trail of Bits Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PHANTOMPULSE revisited: a new resolver and persistent PowerShell]]></title>
+        <id>phantompulse-blockchain-c2-powershell</id>
+        <link href="https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell"/>
+        <updated>2026-12-10T10:48:14.000Z</updated>
+        <summary type="html"><![CDATA[PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.]]></summary>
+        <author>
+            <name>Salim Bitam</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Testing ubiquitous binary formats, Part 1: zlib(s)]]></title>
+        <id>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</id>
+        <link href="https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"/>
+        <updated>2026-12-10T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have trouble verifying vulnerability hypotheses. These codebases are often dense, and constructing an input that reaches a target branch can take hours and thousands of lines of code. To improve testability, we experimented with using agents to build two sets of tools for these types of binary targets: Synthesizers for these complex binary formats that can output syntactically valid but semantically invalid bitstreams, and package the synthesizer libraries behind simple APIs. Fuzzers that can decode and lift bitstreams to an intermediate language, that can then be mutated and lowered back into the bitstream, creating output that is syntactically valid and that can be both semantically valid and invalid.]]></summary>
+        <author>
+            <name>Project Zero</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Glucose in the Air: Introduction to CGM Security]]></title>
+        <id>https://blog.doyensec.com/2026/12/10/glucose_intro.html</id>
+        <link href="https://blog.doyensec.com/2026/12/10/glucose_intro.html"/>
+        <updated>2026-12-09T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[.responsive-iframe {
+    width: 100%;
+    max-width: 700px;      /* Stops growing past 800px on large screens */
+    aspect-ratio: 16 / 9;  /* Automatically scales height to maintain widescreen */
+    height: auto;          /* Overrides any default iframe height attribute */
+    border: 0;
+    display: block;
+  }
+
+
+
+
+
+There are now many brands producing these devices on a large scale, and people can choose between them based on features, OS support, convenience, and pricing. However, not many people actually consider security a key factor when buying them at the pharmacy.
+At Doyensec, we picked up four models from different vendors to assess their security posture and check if (similarly to IoT) the “S” in CGM stands for security, or if their status as medical devices means their manufactu…]]></summary>
+        <author>
+            <name>Doyensec's Blog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[When the web shell never lands: Detecting NemesIIS and iis2bleed]]></title>
         <id>nemesiis-iis2bleed-detection</id>
@@ -225,6 +321,16 @@ Read Code - Receive Bug! mug. We also have it on a T-shirt if they've already go
 PentesterLab store]]></summary>
         <author>
             <name>PentesterLab</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mac onboarding: where the digital employee experience begins]]></title>
+        <id>https://www.jamf.com/blog/mac-onboarding-digital-employee-experience/</id>
+        <link href="https://www.jamf.com/blog/mac-onboarding-digital-employee-experience/"/>
+        <updated>2026-12-07T22:01:00.000Z</updated>
+        <summary type="html"><![CDATA[Onboarding is where the digital employee experience begins. Ready devices, apps and access give new hires a faster, smoother start.]]></summary>
+        <author>
+            <name>Jamf Blog</name>
         </author>
     </entry>
     <entry>
@@ -2246,94 +2352,6 @@ The post SaaS Penetration Testing: What Enterprise Buyers Pay and Why appeared f
         <summary type="html"><![CDATA[Elastic Security Labs analyzes SANSAR, a Linux cryptomining orchestrator that manages miners over Tor, alongside a kernel rootkit, GPU monitoring hooks and a backdoor that retrieves its C2 address from Ethereum.]]></summary>
         <author>
             <name>Salim Bitam</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Introducing ProtoSpector: A Burp Suite Extension for Analyzing, Tampering With, and Testing Protobuf and gRPC Traffic]]></title>
-        <id>https://blog.doyensec.com/2026/11/12/protospector.html</id>
-        <link href="https://blog.doyensec.com/2026/11/12/protospector.html"/>
-        <updated>2026-11-11T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Testing protocol buffers over HTTP can be a notoriously tedious process. Today, we’re excited to announce ProtoSpector, a Burp Suite extension designed to seamlessly decode and encode Protocol Buffer messages on the fly.
-By eliminating the need to constantly switch to external tools or instrumented browser applications, ProtoSpector dramatically accelerates your testing workflow. Whether you want to import an existing Protobuf schema or reverse-engineer descriptors from scratch, this extension gives you the full capability to analyze, tamper with, and test gRPC traffic directly within Burp.
-Features
-🔄 Intelligent Message Decoding & Encoding
-The extension automatically detects supported Protobuf content types and adds a ProtoSpector tab to the request view.
-Two testing approaches are suppo…]]></summary>
-        <author>
-            <name>Doyensec's Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Critical RCE Vulnerability in Apache HTTP Server: Everything You Need To Know]]></title>
-        <id>https://www.wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability</id>
-        <link href="https://www.wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability"/>
-        <updated>2026-11-11T19:49:10.000Z</updated>
-        <summary type="html"><![CDATA[Detect and mitigate CVE-2026-119618, a critical RCE vulnerability in Apache HTTP Server. According to Wiz data, 64% of cloud environments have resources vulnerable to CVE-2026-119618. Immediate patching is advised.]]></summary>
-        <author>
-            <name>Merav Bar</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Decade of Evasion: Celebrating 10 Years of Outflank]]></title>
-        <id>https://www.outflank.nl/?p=6568</id>
-        <link href="https://www.outflank.nl/blog/2026/11/11/a-decade-of-evasion-celebrating-10-years-of-outflank/"/>
-        <updated>2026-11-11T17:38:46.000Z</updated>
-        <summary type="html"><![CDATA[Outflank turned ten this year and we’re celebrating by sharing our journey and giving away swag you can’t buy anywhere. 
-Outflank started in 2016, when Cobalt Strike was still only a few years old, BOFs did not exist yet, EDRs were just AVs with a fancy name and the same easy bypasses, and generative AI was firmly science fiction.  
-At the very beginning, we had no polished website, no elaborate launch campaign, and barely even a company name. What we did have was a four-headed team eager to kick ass, an email address, enough red-team work to keep us very busy and a temporary ‘coming soon’ website with nothing more than just a red hoodie stock photo. 
-That temporary page was intended to be there for ‘just a few weeks’. It stayed up for nearly a year as we were simply focused on client work.
-
-Read full post
-The post A Decade of Evasion: Celebrating 10 Years of Outflank  appeared first on Outflank.]]></summary>
-        <author>
-            <name>Marc Smeets</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Decade of Evasion: Celebrating 10 Years of Outflank]]></title>
-        <id>https://www.outflank.nl/?p=6568</id>
-        <link href="https://www.outflank.nl/blog/2026/11/11/a-decade-of-evasion-celebrating-10-years-of-outflank/"/>
-        <updated>2026-11-11T17:38:46.000Z</updated>
-        <summary type="html"><![CDATA[Outflank turned ten this year and we’re celebrating by sharing our journey and giving away swag you can’t buy anywhere. 
-Outflank started in 2016, when Cobalt Strike was still only a few years old, BOFs did not exist yet, EDRs were just AVs with a fancy name and the same easy bypasses, and generative AI was firmly science fiction.  
-At the very beginning, we had no polished website, no elaborate launch campaign, and barely even a company name. What we did have was a four-headed team eager to kick ass, an email address, enough red-team work to keep us very busy and a temporary ‘coming soon’ website with nothing more than just a red hoodie stock photo. 
-That temporary page was intended to be there for ‘just a few weeks’. It stayed up for nearly a year as we were simply focused on client work.
-
-Read full post
-The post A Decade of Evasion: Celebrating 10 Years of Outflank  appeared first on Outflank.]]></summary>
-        <author>
-            <name>Marc Smeets</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blind trust: stealing credentials through CSP]]></title>
-        <id>blind-trust-stealing-credentials-through-csp</id>
-        <link href="https://portswigger.net/research/blind-trust-stealing-credentials-through-csp"/>
-        <updated>2026-11-11T14:26:01.000Z</updated>
-        <summary type="html"><![CDATA[Content Security Policy is supposed to be the safety net that stops an HTML injection from turning into XSS. Usually it works. But sometimes it doesn't, because the policy allows-lists a domain that h]]></summary>
-        <author>
-            <name>PortSwigger Research</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Proofpoint ITM | 4.4.3.148–5.0.1]]></title>
-        <id>https://bishopfox.com/blog/proofpoint-itm-4-4-3-148-5-0-1</id>
-        <link href="https://bishopfox.com/blog/proofpoint-itm-4-4-3-148-5-0-1"/>
-        <updated>2026-11-11T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A standard user on a Mac running the Proofpoint ITM agent can gain root by creating a file with a crafted name in a OneDrive-managed folder. Bishop Fox breaks down how the File Activity Monitor builds shell commands from filenames, the additional attack paths, and what defenders should do.]]></summary>
-        <author>
-            <name>bishopfox.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Honoring Veterans Means Opening Doors in Cybersecurity]]></title>
-        <id>https://www.synack.com/?p=31500</id>
-        <link href="https://www.synack.com/blog/veterans-in-cybersecurity/"/>
-        <updated>2026-11-11T08:53:00.000Z</updated>
-        <summary type="html"><![CDATA[Military job titles rarely map neatly to cybersecurity roles, but the work behind them often builds skills that matter in offensive security. Mark Kuhr explains how security leaders can evaluate veteran experience through specific questions, bounded exercises, and concrete mentorship. He also offers practical steps for veterans exploring a path into the field.
-The post Honoring Veterans Means Opening Doors in Cybersecurity appeared first on Synack.]]></summary>
-        <author>
-            <name>Mark Kuhr</name>
         </author>
     </entry>
     <entry>
