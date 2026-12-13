@@ -85,6 +85,16 @@
       "siteUrl": "https://portswigger.net/research",
       "articles": [
         {
+          "id": "pwned-as-intended",
+          "author": null,
+          "description": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
+          "link": "https://portswigger.net/research/pwned-as-intended",
+          "publishedOn": "2026-12-12T17:00:00.000Z",
+          "wordCount": 3915,
+          "title": "Pwned as intended: weaponizing documentation at scale",
+          "imageUrl": "https://portswigger.net/cms/images/98/15/dd78-twittercard-pwned_as_intended_x.png"
+        },
+        {
           "id": "dom-invader-v3",
           "author": null,
           "description": "The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place of the original. Everything the original",
@@ -14097,6 +14107,16 @@
       "siteUrl": "https://blog.zsec.uk/",
       "articles": [
         {
+          "id": "5f0a6e1894bd8564c0bf2a35",
+          "author": "Andy Gill",
+          "description": "What is CACD? Continuous Attack, Continuous Defend is a loop where you attack, build a detection, then attack again.",
+          "link": "https://blog.zsec.uk/cacd/",
+          "publishedOn": "2026-12-12T13:14:00.000Z",
+          "wordCount": null,
+          "title": "CACD - Every Time I Get Caught, I Learn Something",
+          "imageUrl": null
+        },
+        {
           "id": "6acb5d6ee1d0456d8d722abc",
           "author": "Andy Gill",
           "description": "How I use LLMs, MCP servers and fuzzing to find CVEs in Go libraries and Ubiquiti hardware, from picking targets to proving bugs and patch diffing.",
@@ -14446,16 +14466,6 @@
           "wordCount": 5014,
           "title": "Reducing Microsoft Sentinel Costs Without Compromising Detection – Part 3: The DNS Quest",
           "imageUrl": "https://blog.nviso.eu/wp-content/uploads/2026/10/26321_BLOG4.png"
-        },
-        {
-          "id": "https://blog.nviso.eu/?p=27298",
-          "author": "Felix Hartmond",
-          "description": "Consolidating detection data is only the first step. In Part 3 of our Detection-as-Code series, we explain how we validate schemas and shared fields, resolve inconsistencies, and integrate checks into GitHub CI pipelines. Tiered validation blocks invalid changes while allowing teams to fix non-urgent issues over time.",
-          "link": "https://blog.nviso.eu/2026/11/13/detection-engineering-implementing-detection-as-code-in-an-existing-environment-part-3-validation-and-future-possibilities/",
-          "publishedOn": "2026-11-13T08:27:57.000Z",
-          "wordCount": 4242,
-          "title": "Detection Engineering: Implementing Detection-as-Code in an Existing Environment: Part 3 – Validation and Future Possibilities",
-          "imageUrl": "https://blog.nviso.eu/wp-content/uploads/2026/10/blog-linkedin-detection-part3.png"
         }
       ]
     },
@@ -14676,6 +14686,16 @@
       "feedUrl": "https://blog.zsec.uk/rss/",
       "siteUrl": "https://blog.zsec.uk/",
       "articles": [
+        {
+          "id": "5f0a6e1894bd8564c0bf2a35",
+          "author": "Andy Gill",
+          "description": "What is CACD? Continuous Attack, Continuous Defend is a loop where you attack, build a detection, then attack again.",
+          "link": "https://blog.zsec.uk/cacd/",
+          "publishedOn": "2026-12-12T13:14:00.000Z",
+          "wordCount": null,
+          "title": "CACD - Every Time I Get Caught, I Learn Something",
+          "imageUrl": null
+        },
         {
           "id": "6acb5d6ee1d0456d8d722abc",
           "author": "Andy Gill",
@@ -15850,36 +15870,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9f0c85b0fbfc8440/6afdfa0277abc4ce81d3ae97/image2.png"
-        },
-        {
-          "id": "agentic-offensive-frameworks-detection-artex",
-          "author": "Mika Ayenson",
-          "description": "Five agentic offensive frameworks act in bursts of two to 25 seconds, and none enforces authorization in code. What ARTEX, CyberStrikeAI, Cairn, PentAGI, and HexStrike leave in your telemetry, and the ES|QL hunt that catches them.",
-          "link": "https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex",
-          "publishedOn": "2026-11-13T16:00:00.000Z",
-          "wordCount": 31011,
-          "title": "Inside the loop: Five AI attack frameworks that never ask permission",
-          "enclosure": {
-            "url": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt65a3888c587a2e5a/6af6ddafd41eec3efa5ffb68/agentic-offensive-frameworks.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt65a3888c587a2e5a/6af6ddafd41eec3efa5ffb68/agentic-offensive-frameworks.png"
-        },
-        {
-          "id": "cyberstrikeai-aws-cloudtrail-intrusion",
-          "author": "Samir Bousseaden,Bryan Porras Blanch,Terrance DeJesus",
-          "description": "A CyberStrikeAI server spent 16 days in four AWS accounts using eight identities, and the CloudTrail record shows why six detection rules each caught only part of it.",
-          "link": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
-          "publishedOn": "2026-11-13T15:27:20.000Z",
-          "wordCount": 30192,
-          "title": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
-          "enclosure": {
-            "url": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt6563bd994d897304/6af5db091380e64ad87e1178/image2.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt6563bd994d897304/6af5db091380e64ad87e1178/image2.png"
         }
       ]
     },
@@ -16461,21 +16451,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://www.datocms-assets.com/75231/1794845559-ai-s-a-2x-1.png"
-        },
-        {
-          "id": "https://www.wiz.io/blog/inside-green-agent-investigation",
-          "author": "Green Agent",
-          "description": "See how the Green Agent balanced security urgency with business continuity to turn a toxic combination into an executable remediation plan and ready-to-merge pull requests.",
-          "link": "https://www.wiz.io/blog/inside-green-agent-investigation",
-          "publishedOn": "2026-11-13T17:05:02.000Z",
-          "wordCount": 26864,
-          "title": "The Green Agent POV: Formulating the Fix for an Exposed Container with Sensitive Data Access",
-          "enclosure": {
-            "url": "https://www.datocms-assets.com/75231/1794575501-green-pov-2x.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "https://www.datocms-assets.com/75231/1794575501-green-pov-2x.png"
         }
       ]
     },
