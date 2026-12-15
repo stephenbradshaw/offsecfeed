@@ -2,10 +2,57 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://stephenbradshaw.github.io/offsecfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-14T11:32:06.280Z</updated>
+    <updated>2026-12-15T17:36:45.262Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://stephenbradshaw.github.io/offsecfeed/index.html"/>
     <link rel="self" href="https://stephenbradshaw.github.io/offsecfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Introducing macOS Offensive Security Tradecraft]]></title>
+        <id>https://specterops.io/?p=31572</id>
+        <link href="https://specterops.io/blog/2026/12/15/macos-offensive-security-tradecraft-course/"/>
+        <updated>2026-12-15T17:15:00.000Z</updated>
+        <summary type="html"><![CDATA[TL;DR: macOS Offensive Security Tradecraft is a new on-demand course covering how to assess and attack macOS environments using adversary tradecraft drawn from SpecterOps client engagements.  The SpecterOps Tradecraft Academy catalog is growing. Today we’re adding a new macOS Offensive Security Tradecraft course.  The Problem with macOS Security  When I started preparing for macOS-focused client […]
+The post Introducing macOS Offensive Security Tradecraft  appeared first on SpecterOps.]]></summary>
+        <author>
+            <name>Lance B. Cain</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days]]></title>
+        <id>https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results</id>
+        <link href="https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results"/>
+        <updated>2026-12-14T18:17:37.000Z</updated>
+        <summary type="html"><![CDATA[At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure]]></summary>
+        <author>
+            <name>Nir Ohfeld</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[One extra file turns AWS HealthOmics MCP linting into code execution]]></title>
+        <id>aws-healthomics-mcp-code-execution-cve-2026-142134</id>
+        <link href="https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134"/>
+        <updated>2026-12-14T15:30:00.000Z</updated>
+        <summary type="html"><![CDATA[A bundle-root WDL.py replaced the installed validator and ran as the MCP server user, so we took a real test AWS session and replayed it.]]></summary>
+        <author>
+            <name>Bryan Porras Blanch</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Glucose in the Air: Breaking CGMs Over Bluetooth]]></title>
+        <id>https://blog.doyensec.com/2026/12/14/breaking-cgms-over-bluetooth.html</id>
+        <link href="https://blog.doyensec.com/2026/12/14/breaking-cgms-over-bluetooth.html"/>
+        <updated>2026-12-13T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ol { list-style-type: decimal }
+
+We’re back home, after our “Glucose in the Air: Wireless Medical IoT Without a Trust Anchor” presentation at Black Hat Europe. In Part 1 we introduced the Continuous Glucose Monitor (CGM) ecosystem, the four sensors we tested, and the threat model we used to test them. In this blog post we cover the technical details of the design and implementation bugs we discovered.
+As a quick reminder, the Libre 3 Plus and the Dexcom G7 held up well, with only informational findings. The Sinocare iCan i3 and the Sibionics GS3 did not. Between the two, we reported fifteen vulnerabilities. For brevity, this post focuses on the findings with the greatest impact on patients, from the Bluetooth link through to the vendors’ cloud infrastructure.
+Security impact
+  
+If you pref…]]></summary>
+        <author>
+            <name>Doyensec's Blog</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Annual Lookback - For the 15th time]]></title>
         <id>6a9d5d2fa54149d0f06eea6b</id>
@@ -114,6 +161,16 @@
         <summary type="html"><![CDATA[Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.]]></summary>
         <author>
             <name>Ruben Groenewoud,Bryan Porras Blanch,Jonhnathan Ribeiro,Samir Bousseaden</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Seeing Is Believing: Tracing Octo2’s Accessibility Abuse Through Forensic Artifacts]]></title>
+        <id>https://www.jamf.com/blog/octo2-accessibility-abuse-forensic-artifacts/</id>
+        <link href="https://www.jamf.com/blog/octo2-accessibility-abuse-forensic-artifacts/"/>
+        <updated>2026-12-10T17:46:00.000Z</updated>
+        <summary type="html"><![CDATA[Octo2 hijacks Android's Accessibility Service to steal credentials and one-time codes, and this trace shows where it leaves evidence.]]></summary>
+        <author>
+            <name>Jamf Blog</name>
         </author>
     </entry>
     <entry>
@@ -2269,26 +2326,6 @@ The post What Enterprise Buyers Want From AI Pentesting, According to the Data a
         <summary type="html"><![CDATA[Meet the Wiz AI Security Agent, your newest security teammate to discover AI agents, understand their purpose, and expose hidden risks.]]></summary>
         <author>
             <name>Snegha Ramnarayanan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Below the Waterline Stage 3 - Writing Red Team Reports Properly]]></title>
-        <id>6a6ddf611f2854065d4481dc</id>
-        <link href="https://blog.zsec.uk/below-the-waterline-reporting/"/>
-        <updated>2026-11-15T09:25:31.000Z</updated>
-        <summary type="html"><![CDATA[How to write red team reports that get acted on: executive summaries, findings, severity ratings and turning technical work into business impact.]]></summary>
-        <author>
-            <name>Andy Gill</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Below the Waterline Stage 3 - Writing Red Team Reports Properly]]></title>
-        <id>6a6ddf611f2854065d4481dc</id>
-        <link href="https://blog.zsec.uk/below-the-waterline-reporting/"/>
-        <updated>2026-11-15T09:25:31.000Z</updated>
-        <summary type="html"><![CDATA[How to write red team reports that get acted on: executive summaries, findings, severity ratings and turning technical work into business impact.]]></summary>
-        <author>
-            <name>Andy Gill</name>
         </author>
     </entry>
     <entry>

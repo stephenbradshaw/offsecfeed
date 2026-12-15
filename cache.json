@@ -6,6 +6,16 @@
       "siteUrl": null,
       "articles": [
         {
+          "id": "https://specterops.io/?p=31572",
+          "author": "Lance B. Cain",
+          "description": "TL;DR: macOS Offensive Security Tradecraft is a new on-demand course covering how to assess and attack macOS environments using adversary tradecraft drawn from SpecterOps client engagements.  The SpecterOps Tradecraft Academy catalog is growing. Today we’re adding a new macOS Offensive Security Tradecraft course.  The Problem with macOS Security  When I started preparing for macOS-focused client […]\nThe post Introducing macOS Offensive Security Tradecraft  appeared first on SpecterOps.",
+          "link": "https://specterops.io/blog/2026/12/15/macos-offensive-security-tradecraft-course/",
+          "publishedOn": "2026-12-15T17:15:00.000Z",
+          "wordCount": 4751,
+          "title": "Introducing macOS Offensive Security Tradecraft",
+          "imageUrl": "https://specterops.io/wp-content/uploads/sites/3/2026/12/macOS-blog-1200x633-1.png"
+        },
+        {
           "id": "https://specterops.io/?p=31393",
           "author": "Valdemar Carøe",
           "description": "TL;DR: HashiCorp Vault is commonly treated as a secure place to store secrets, but modern Vault deployments do much more than return values from a key-value store. They generate cloud and database credentials, issue certificates, sign data, decrypt ciphertext, map external identities, and mint authentication material. We built an OpenHound extension for HashiCorp Vault, to […]\nThe post Introducing Attack Path Management for HashiCorp Vault appeared first on SpecterOps.",
@@ -13967,6 +13977,16 @@
       "siteUrl": "https://blog.doyensec.com/atom.xml",
       "articles": [
         {
+          "id": "https://blog.doyensec.com/2026/12/14/breaking-cgms-over-bluetooth.html",
+          "author": null,
+          "description": "ol { list-style-type: decimal }\n\nWe’re back home, after our “Glucose in the Air: Wireless Medical IoT Without a Trust Anchor” presentation at Black Hat Europe. In Part 1 we introduced the Continuous Glucose Monitor (CGM) ecosystem, the four sensors we tested, and the threat model we used to test them. In this blog post we cover the technical details of the design and implementation bugs we discovered.\nAs a quick reminder, the Libre 3 Plus and the Dexcom G7 held up well, with only informational findings. The Sinocare iCan i3 and the Sibionics GS3 did not. Between the two, we reported fifteen vulnerabilities. For brevity, this post focuses on the findings with the greatest impact on patients, from the Bluetooth link through to the vendors’ cloud infrastructure.\nSecurity impact\n  \nIf you pref…",
+          "link": "https://blog.doyensec.com/2026/12/14/breaking-cgms-over-bluetooth.html",
+          "publishedOn": "2026-12-13T23:00:00.000Z",
+          "wordCount": 5191,
+          "title": "Glucose in the Air: Breaking CGMs Over Bluetooth",
+          "imageUrl": null
+        },
+        {
           "id": "https://blog.doyensec.com/2026/12/10/glucose_intro.html",
           "author": null,
           "description": ".responsive-iframe {\n    width: 100%;\n    max-width: 700px;      /* Stops growing past 800px on large screens */\n    aspect-ratio: 16 / 9;  /* Automatically scales height to maintain widescreen */\n    height: auto;          /* Overrides any default iframe height attribute */\n    border: 0;\n    display: block;\n  }\n\n\n\n\n\nThere are now many brands producing these devices on a large scale, and people can choose between them based on features, OS support, convenience, and pricing. However, not many people actually consider security a key factor when buying them at the pharmacy.\nAt Doyensec, we picked up four models from different vendors to assess their security posture and check if (similarly to IoT) the “S” in CGM stands for security, or if their status as medical devices means their manufactu…",
@@ -14164,16 +14184,6 @@
           "publishedOn": "2026-11-22T15:55:58.000Z",
           "wordCount": null,
           "title": "Taking SSH Off the Internet With Cloudflare Tunnel and Access - Pt3",
-          "imageUrl": null
-        },
-        {
-          "id": "6a6ddf611f2854065d4481dc",
-          "author": "Andy Gill",
-          "description": "How to write red team reports that get acted on: executive summaries, findings, severity ratings and turning technical work into business impact.",
-          "link": "https://blog.zsec.uk/below-the-waterline-reporting/",
-          "publishedOn": "2026-11-15T09:25:31.000Z",
-          "wordCount": null,
-          "title": "Below the Waterline Stage 3 - Writing Red Team Reports Properly",
           "imageUrl": null
         }
       ]
@@ -14754,16 +14764,6 @@
           "publishedOn": "2026-11-22T15:55:58.000Z",
           "wordCount": null,
           "title": "Taking SSH Off the Internet With Cloudflare Tunnel and Access - Pt3",
-          "imageUrl": null
-        },
-        {
-          "id": "6a6ddf611f2854065d4481dc",
-          "author": "Andy Gill",
-          "description": "How to write red team reports that get acted on: executive summaries, findings, severity ratings and turning technical work into business impact.",
-          "link": "https://blog.zsec.uk/below-the-waterline-reporting/",
-          "publishedOn": "2026-11-15T09:25:31.000Z",
-          "wordCount": null,
-          "title": "Below the Waterline Stage 3 - Writing Red Team Reports Properly",
           "imageUrl": null
         }
       ]
@@ -15627,6 +15627,21 @@
       "siteUrl": "https://www.elastic.co/security-labs",
       "articles": [
         {
+          "id": "aws-healthomics-mcp-code-execution-cve-2026-142134",
+          "author": "Bryan Porras Blanch",
+          "description": "A bundle-root WDL.py replaced the installed validator and ran as the MCP server user, so we took a real test AWS session and replayed it.",
+          "link": "https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134",
+          "publishedOn": "2026-12-14T15:30:00.000Z",
+          "wordCount": 27658,
+          "title": "One extra file turns AWS HealthOmics MCP linting into code execution",
+          "enclosure": {
+            "url": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt7c2d8462760b1041/6b1f9b3d7e35bbe72a834d8e/image3.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt7c2d8462760b1041/6b1f9b3d7e35bbe72a834d8e/image3.png"
+        },
+        {
           "id": "linux-ransomware-protection-yara-memory-scanning",
           "author": "Roxana Gheorghe,Mia LaVada",
           "description": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet.",
@@ -15889,6 +15904,16 @@
       "siteUrl": "https://www.jamf.com/blog/",
       "articles": [
         {
+          "id": "https://www.jamf.com/blog/octo2-accessibility-abuse-forensic-artifacts/",
+          "author": null,
+          "description": "Octo2 hijacks Android's Accessibility Service to steal credentials and one-time codes, and this trace shows where it leaves evidence.",
+          "link": "https://www.jamf.com/blog/octo2-accessibility-abuse-forensic-artifacts/",
+          "publishedOn": "2026-12-10T17:46:00.000Z",
+          "wordCount": 2970,
+          "title": "Seeing Is Believing: Tracing Octo2’s Accessibility Abuse Through Forensic Artifacts",
+          "imageUrl": "https://media.jamf.com/images/news/2026/How_the_Octo2_Android_banking_trojan_abuses_Accessibility_Services__and_the_forensic_artifacts_it_leaves_on_an_unrooted_device__from_reverse-engineered_sample_analysis..webp?h=400&q=80&w=700"
+        },
+        {
           "id": "https://www.jamf.com/blog/mac-onboarding-digital-employee-experience/",
           "author": null,
           "description": "Onboarding is where the digital employee experience begins. Ready devices, apps and access give new hires a faster, smoother start.",
@@ -16057,6 +16082,21 @@
       "feedUrl": "https://www.wiz.io/feed/rss.xml",
       "siteUrl": "https://www.wiz.io",
       "articles": [
+        {
+          "id": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+          "author": "Nir Ohfeld",
+          "description": "At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure",
+          "link": "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+          "publishedOn": "2026-12-14T18:17:37.000Z",
+          "wordCount": 30269,
+          "title": "ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",
+          "enclosure": {
+            "url": "https://www.datocms-assets.com/75231/1797261021-blog-cover-sposners-1.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://www.datocms-assets.com/75231/1797261021-blog-cover-sposners-1.png"
+        },
         {
           "id": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
           "author": "Shahar Yakov",
