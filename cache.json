@@ -172,6 +172,16 @@
       "siteUrl": "https://projectzero.google/",
       "articles": [
         {
+          "id": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+          "author": null,
+          "description": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that likely depends on environmental factors and the process model used by the targeted userspace TCP server. Instead, I want to show the mechanism of how this type of concurrency can occur to encourage comprehensive remediation of the issue. Thanks to Willem de Bruijn for discussing the idea and pointing me to relevant documentation.",
+          "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+          "publishedOn": "2026-12-18T08:00:00.000Z",
+          "wordCount": 1735,
+          "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+          "imageUrl": "https://projectzero.google/images/preview_image.png"
+        },
+        {
           "id": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
           "author": null,
           "description": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs have trouble verifying vulnerability hypotheses. These codebases are often dense, and constructing an input that reaches a target branch can take hours and thousands of lines of code. To improve testability, we experimented with using agents to build two sets of tools for these types of binary targets: Synthesizers for these complex binary formats that can output syntactically valid but semantically invalid bitstreams, and package the synthesizer libraries behind simple APIs. Fuzzers that can decode and lift bitstreams to an intermediate language, that can then be mutated and lowered back into the bitstream, creating output that is syntactically valid and that can be both semantically valid and invalid.",
@@ -399,17 +409,6 @@
           "publishedOn": "2026-12-08T19:38:38.000Z",
           "wordCount": null,
           "title": "The December 2026 Security Update Review",
-          "itunes": {},
-          "imageUrl": null
-        },
-        {
-          "id": "5894c269e4fcb5e65a1ed623:58a5b38cb3db2bd67b608658:6afc8af3c5d2263869d154cd",
-          "author": "Nitesh Surana",
-          "description": "Local LLM inference is seeing adoption in default developer workflows, and the tooling that serves those models now ships inside products developers already trust. One of those is Docker Model Runner (DMR), the feature in Docker Desktop that pulls, runs, and serves models locally. In November 2025, we reported ZDI-26-150 / CVE-2026-28400, a denial-of-service (on macOS) stemming from an unauthenticated argument-injection vulnerability in DMR. A container created with the default set of privileges could overwrite and corrupt the Docker Desktop VM’s data disk. Further analysis, under non-default configurations, turned the same primitive into arbitrary code execution on the host, on both macOS and Windows.\nIn this post, we walk through the full chain: the argument-injection primitive, the host…",
-          "link": "https://www.thezdi.com/blog/2026/11/17/hostile-inference-exploiting-docker-model-runner-for-container-escapes",
-          "publishedOn": "2026-11-18T17:23:52.000Z",
-          "wordCount": null,
-          "title": "Hostile Inference: Exploiting Docker Model Runner for Container Escapes",
           "itunes": {},
           "imageUrl": null
         }
@@ -14583,6 +14582,16 @@
       "siteUrl": "https://www.synack.com/",
       "articles": [
         {
+          "id": "https://www.synack.com/?p=31926",
+          "author": "Phil Whitby",
+          "description": "An unauthenticated configuration endpoint returned the server’s JWT signing key, Basic-auth credentials, and internal infrastructure config to any anonymous visitor. With the leaked key, our autonomous agent, Sara AI, showed how an attacker could forge an admin JWT, dump the superadmin account, and recover its plaintext password, turning a config leak into full administrative account takeover.\nThe post The Browser Needed the Signing Key, So the Server Gave It to Everyone appeared first on Synack.",
+          "link": "https://www.synack.com/blog/leaked-jwt-signing-key-admin-takeover/",
+          "publishedOn": "2026-12-18T19:55:08.000Z",
+          "wordCount": 4810,
+          "title": "The Browser Needed the Signing Key, So the Server Gave It to Everyone",
+          "imageUrl": "https://www.synack.com/wp-content/uploads/2026/12/Sara-AI-Pentest-signing-key.png"
+        },
+        {
           "id": "https://www.synack.com/?p=31909",
           "author": "Del Wright",
           "description": "A utility used both Sara AI Pentesting and the Synack Red Team to test the same batch of web applications. The Synack Red Team found their first critical vulnerability just 20 minutes into the test, and overall Sara delivered 1,176 accepted findings in total.\nThe post Sara AI Pentest and the Synack Red Team Uncover 33 Critical Vulnerabilities Together appeared first on Synack.",
@@ -14661,16 +14670,6 @@
           "wordCount": 5337,
           "title": "Only 15% of Surveyed Teams Validate Continuously. What Should CISOs Change?",
           "imageUrl": "https://www.synack.com/wp-content/uploads/2026/11/synack-continuous-validation-og.webp"
-        },
-        {
-          "id": "https://www.synack.com/?p=31665",
-          "author": "Tim Nordvedt",
-          "description": "What External Network Penetration Testing Covers External network penetration testing evaluates an organization’s internet-facing infrastructure from the position of an attacker who holds no credentials and no internal access, working from publicly available information the same way a real adversary would. That starting position is what separates it from every other testing discipline, since the […]\nThe post External Network Penetration Testing: Enterprise Methodology and What’s Included appeared first on Synack.",
-          "link": "https://www.synack.com/blog/external-network-penetration-testing/",
-          "publishedOn": "2026-11-19T13:42:08.000Z",
-          "wordCount": 5387,
-          "title": "External Network Penetration Testing: Enterprise Methodology and What’s Included",
-          "imageUrl": "https://www.synack.com/wp-content/uploads/2026/11/synack-external-network-penetration-testing-og.webp"
         }
       ]
     },
@@ -15658,6 +15657,36 @@
       "siteUrl": "https://www.elastic.co/security-labs",
       "articles": [
         {
+          "id": "suomirat-rust-backdoor-clickfix-kongtuke",
+          "author": "Daniel Stepanic,Jia Yu Chan",
+          "description": "Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732.",
+          "link": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+          "publishedOn": "2026-12-18T23:42:23.000Z",
+          "wordCount": 38889,
+          "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+          "enclosure": {
+            "url": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt61ea298d4d7849dd/6b2474ea7d5ac851d5a33b51/image13.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt61ea298d4d7849dd/6b2474ea7d5ac851d5a33b51/image13.png"
+        },
+        {
+          "id": "agentic-telemetry-security-detections",
+          "author": "Mika Ayenson",
+          "description": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable.",
+          "link": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
+          "publishedOn": "2026-12-17T16:39:46.000Z",
+          "wordCount": null,
+          "title": "Agentic telemetry is evolving; are your security detections keeping up?",
+          "enclosure": {
+            "url": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9463712f188a2c54/6b241068536267ca4fb7c313/image2.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9463712f188a2c54/6b241068536267ca4fb7c313/image2.png"
+        },
+        {
           "id": "auditbeat-linux-cloud-server-monitoring",
           "author": "Aaron Jewitt",
           "description": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers.",
@@ -15926,21 +15955,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt80cbdbf2fbd4f976/6afd53c0706cd3af058d1884/image6.png"
-        },
-        {
-          "id": "we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published",
-          "author": "Elastic Security Labs",
-          "description": "Versions 1.26.1 and 1.26.2 stole Azure, Azure DevOps and GitHub Actions tokens from a .pth hook that ran on every Python launch, so if either one touched a build agent or a laptop, assume every secret on that host is gone.",
-          "link": "https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published",
-          "publishedOn": "2026-11-18T00:00:00.000Z",
-          "wordCount": 35734,
-          "title": "We caught the agent-framework PyPI compromise six minutes after it published",
-          "enclosure": {
-            "url": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9f0c85b0fbfc8440/6afdfa0277abc4ce81d3ae97/image2.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9f0c85b0fbfc8440/6afdfa0277abc4ce81d3ae97/image2.png"
         }
       ]
     },
@@ -16068,16 +16082,6 @@
           "wordCount": 2398,
           "title": "In the age of AI, not all identity and access management solutions are the same",
           "imageUrl": "https://media.jamf.com/images/news/2026/ai-cant-clone-iam-vendor-moat.webp?h=400&q=80&w=700"
-        },
-        {
-          "id": "https://www.jamf.com/blog/sms-of-death-android-zero-click-vulnerability/",
-          "author": null,
-          "description": "A zero-click Android flaw lets one malformed SMS crash the telephony process, dropping calls and causing repeated disruption.",
-          "link": "https://www.jamf.com/blog/sms-of-death-android-zero-click-vulnerability/",
-          "publishedOn": "2026-11-18T18:07:00.000Z",
-          "wordCount": 3033,
-          "title": "SMS of Death: how an 8-byte payload can crash Android’s telephony stack",
-          "imageUrl": "https://media.jamf.com/images/news/2026/sms-of-death-android-zero-click-vulnerability.webp?h=400&q=80&w=700"
         }
       ]
     },
@@ -16587,21 +16591,6 @@
             "type": "image/gif"
           },
           "imageUrl": "https://www.datocms-assets.com/75231/1795124139-threat_update-kics_alert_custom.gif"
-        },
-        {
-          "id": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
-          "author": "Nir Ohfeld",
-          "description": "Two critical HTTP/2 flaws can allow attackers to compromise NGINX servers, putting the websites, APIs, and sensitive data they handle at risk.",
-          "link": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
-          "publishedOn": "2026-11-18T15:13:20.000Z",
-          "wordCount": 29507,
-          "title": "Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007",
-          "enclosure": {
-            "url": "https://www.datocms-assets.com/75231/1794936719-img_7875.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "https://www.datocms-assets.com/75231/1794936719-img_7875.png"
         }
       ]
     },
@@ -16610,6 +16599,16 @@
       "feedUrl": "https://cocomelonc.github.io/feed.xml",
       "siteUrl": "https://cocomelonc.github.io/",
       "articles": [
+        {
+          "id": "https://cocomelonc.github.io/malware/2026/12/16/malware-cryptography-50.html",
+          "author": null,
+          "description": "﷽",
+          "link": "https://cocomelonc.github.io/malware/2026/12/16/malware-cryptography-50.html",
+          "publishedOn": "2026-12-16T23:00:00.000Z",
+          "wordCount": 1923,
+          "title": "Malware and cryptography 50 - encrypt/decrypt payload with PRINCE. Simple C example.",
+          "imageUrl": "https://cocomelonc.github.io/assets/images/240/2026-12-18_12-50_1.png"
+        },
         {
           "id": "https://cocomelonc.github.io/malware/2026/12/06/malware-cryptography-49.html",
           "author": null,
@@ -16639,16 +16638,6 @@
           "wordCount": 2002,
           "title": "Malware and cryptography 47 - encrypt/decrypt payload via Trivium. Simple C example.",
           "imageUrl": "https://cocomelonc.github.io/assets/images/237/2026-11-27_16-31.png"
-        },
-        {
-          "id": "https://cocomelonc.github.io/research/2026/11/18/physical-covert-channels-2.html",
-          "author": null,
-          "description": "﷽",
-          "link": "https://cocomelonc.github.io/research/2026/11/18/physical-covert-channels-2.html",
-          "publishedOn": "2026-11-18T19:00:00.000Z",
-          "wordCount": 4927,
-          "title": "Optical recon over light - part 2. Android Build metadata. Simple Kotlin and C example",
-          "imageUrl": "https://cocomelonc.github.io/assets/images/236/photo_2026-11-23_02-50-34.jpg"
         }
       ]
     },

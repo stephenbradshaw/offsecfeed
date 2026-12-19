@@ -59,6 +59,123 @@
             data-action="toggle-accordions"
             title="Click to toggle the day, Ctrl + click to toggle all."
           >
+            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-18 datetime="2026-12-18T23:42:23.000Z">2026-12-18</time>
+            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-18 datetime="2026-12-18T23:42:23.000Z"></time>
+          </button>
+        </h2>
+        <ul class="sources card">
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >Elastic Security Labs</button>
+                  <a class="source-heading__link" href="https://www.elastic.co/security-labs">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="suomirat-rust-backdoor-clickfix-kongtuke"
+                        open
+                      >
+                        <summary class="article-expander__title">SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt61ea298d4d7849dd/6b2474ea7d5ac851d5a33b51/image13.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732.</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;130
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >Synack</button>
+                  <a class="source-heading__link" href="https://www.synack.com/">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://www.synack.com/?p&#x3D;31926"
+                        open
+                      >
+                        <summary class="article-expander__title">The Browser Needed the Signing Key, So the Server Gave It to Everyone</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.synack.com/blog/leaked-jwt-signing-key-admin-takeover/">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://www.synack.com/wp-content/uploads/2026/12/Sara-AI-Pentest-signing-key.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>An unauthenticated configuration endpoint returned the server’s JWT signing key, Basic-auth credentials, and internal infrastructure config to any anonymous visitor. With the leaked key, our autonomous agent, Sara AI, showed how an attacker could forge an admin JWT, dump the superadmin account, and recover its plaintext password, turning a config leak into full administrative account takeover.
+The post The Browser Needed the Signing Key, So the Server Gave It to Everyone appeared first on Synack.</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;16
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >Project Zero</button>
+                  <a class="source-heading__link" href="https://projectzero.google/">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://projectzero.google/2026/12/linux-ip-concurrency.html"
+                        open
+                      >
+                        <summary class="article-expander__title">Concurrency in the Linux IP stack using RSS and IP fragmentation</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://projectzero.google/2026/12/linux-ip-concurrency.html">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://projectzero.google/images/preview_image.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that likely depends on environmental factors and the process model used by the targeted userspace TCP server. Instead, I want to show the mechanism of how this type of concurrency can occur to encourage comprehensive remediation of the issue. Thanks to Willem de Bruijn for discussing the idea and pointing me to relevant documentation.</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;6
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
+        </ul>
+      </section>
+      <section class="daily-content js-toggle-accordions-scope">
+        <h2 class="daily-heading">
+          <button
+            class="daily-heading-toggle"
+            data-action="toggle-accordions"
+            title="Click to toggle the day, Ctrl + click to toggle all."
+          >
             <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-17 datetime="2026-12-17T18:31:22.000Z">2026-12-17</time>
             <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-17 datetime="2026-12-17T18:31:22.000Z"></time>
           </button>
@@ -125,6 +242,38 @@
 The post Introducing Manticore, a Go library for Building Security Tools appeared first on SpecterOps.</span>
                                 &ensp;<span class="article-reading-time">(&hairsp;16
                                   min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >Elastic Security Labs</button>
+                  <a class="source-heading__link" href="https://www.elastic.co/security-labs">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="agentic-telemetry-security-detections"
+                        open
+                      >
+                        <summary class="article-expander__title">Agentic telemetry is evolving; are your security detections keeping up?</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9463712f188a2c54/6b241068536267ca4fb7c313/image2.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable.</span>
                             </span>
                           </div>
                         </a>
@@ -245,11 +394,45 @@ The post PTP’s next chapter: entering the public markets appeared first on Pen
             data-action="toggle-accordions"
             title="Click to toggle the day, Ctrl + click to toggle all."
           >
-            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-16 datetime="2026-12-16T19:10:01.000Z">2026-12-16</time>
-            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-16 datetime="2026-12-16T19:10:01.000Z"></time>
+            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-12-16 datetime="2026-12-16T23:00:00.000Z">2026-12-16</time>
+            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-12-16 datetime="2026-12-16T23:00:00.000Z"></time>
           </button>
         </h2>
         <ul class="sources card">
+            <li class="card__section">
+              <section class="js-toggle-accordions-scope">
+                <h3 class="source-heading">
+                  <button
+                    class="source-heading__name"
+                    data-action="toggle-accordions"
+                    title="Click to toggle the source, Ctrl + click to toggle all."
+                  >cocomelonc</button>
+                  <a class="source-heading__link" href="https://cocomelonc.github.io/">Open</a>
+                </h3>
+                <section class="articles-per-source">
+                    <article>
+                      <details
+                        class="article-expander"
+                        data-action="toggle-native-accordion"
+                        data-accordion-key="https://cocomelonc.github.io/malware/2026/12/16/malware-cryptography-50.html"
+                        open
+                      >
+                        <summary class="article-expander__title">Malware and cryptography 50 - encrypt/decrypt payload with PRINCE. Simple C example.</summary>
+                        <a class="article-summary-link article-summary-box-outer" href="https://cocomelonc.github.io/malware/2026/12/16/malware-cryptography-50.html">
+                          <div class="article-summary-box-inner media-object">
+                              <img src="https://cocomelonc.github.io/assets/images/240/2026-12-18_12-50_1.png" loading="lazy" class="media-object__media article-image" />
+                            <span class="media-object__text">
+                              <span>﷽</span>
+                                &ensp;<span class="article-reading-time">(&hairsp;6
+                                  min&hairsp;)</span>
+                            </span>
+                          </div>
+                        </a>
+                      </details>
+                    </article>
+                </section>
+              </section>
+            </li>
             <li class="card__section">
               <section class="js-toggle-accordions-scope">
                 <h3 class="source-heading">
@@ -6606,223 +6789,6 @@ The post Breaking Free:  A New Jailbreak for the Unitree Go2 appeared first on 
                               <span>The FBI’s November 13 FLASH advisory on ARTEX describes attackers using an agentic penetration testing framework to automate reconnaissance, exploitation, privilege escalation, and other stages of an intrusion. Some attacks progressed from initial targeting to privileged access in under three hours.  That speed creates an urgent problem for defenders. It also makes an existing question […]
 The post The FBI ARTEX Advisory and the Paths to Your Critical Systems  appeared first on SpecterOps.</span>
                                 &ensp;<span class="article-reading-time">(&hairsp;17
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >Synack</button>
-                  <a class="source-heading__link" href="https://www.synack.com/">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.synack.com/?p&#x3D;31665"
-                        open
-                      >
-                        <summary class="article-expander__title">External Network Penetration Testing: Enterprise Methodology and What’s Included</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.synack.com/blog/external-network-penetration-testing/">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://www.synack.com/wp-content/uploads/2026/11/synack-external-network-penetration-testing-og.webp" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>What External Network Penetration Testing Covers External network penetration testing evaluates an organization’s internet-facing infrastructure from the position of an attacker who holds no credentials and no internal access, working from publicly available information the same way a real adversary would. That starting position is what separates it from every other testing discipline, since the […]
-The post External Network Penetration Testing: Enterprise Methodology and What’s Included appeared first on Synack.</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;18
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
-        </ul>
-      </section>
-      <section class="daily-content js-toggle-accordions-scope">
-        <h2 class="daily-heading">
-          <button
-            class="daily-heading-toggle"
-            data-action="toggle-accordions"
-            title="Click to toggle the day, Ctrl + click to toggle all."
-          >
-            <time class="daily-heading-toggle__weekday js-offset-weekday" data-offset-date=2026-11-18 datetime="2026-11-18T19:00:00.000Z">2026-11-18</time>
-            <time class="daily-heading-toggle__date js-offset-date" data-offset-date=2026-11-18 datetime="2026-11-18T19:00:00.000Z"></time>
-          </button>
-        </h2>
-        <ul class="sources card">
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >cocomelonc</button>
-                  <a class="source-heading__link" href="https://cocomelonc.github.io/">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://cocomelonc.github.io/research/2026/11/18/physical-covert-channels-2.html"
-                        open
-                      >
-                        <summary class="article-expander__title">Optical recon over light - part 2. Android Build metadata. Simple Kotlin and C example</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://cocomelonc.github.io/research/2026/11/18/physical-covert-channels-2.html">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://cocomelonc.github.io/assets/images/236/photo_2026-11-23_02-50-34.jpg" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>﷽</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;16
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >Jamf Blog</button>
-                  <a class="source-heading__link" href="https://www.jamf.com/blog/">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.jamf.com/blog/sms-of-death-android-zero-click-vulnerability/"
-                        open
-                      >
-                        <summary class="article-expander__title">SMS of Death: how an 8-byte payload can crash Android’s telephony stack</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.jamf.com/blog/sms-of-death-android-zero-click-vulnerability/">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://media.jamf.com/images/news/2026/sms-of-death-android-zero-click-vulnerability.webp?h&#x3D;400&amp;q&#x3D;80&amp;w&#x3D;700" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>A zero-click Android flaw lets one malformed SMS crash the telephony process, dropping calls and causing repeated disruption.</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;10
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >Zero Day Initiative - Blog</button>
-                  <a class="source-heading__link" href="https://www.thezdi.com/blog/">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="5894c269e4fcb5e65a1ed623:58a5b38cb3db2bd67b608658:6afc8af3c5d2263869d154cd"
-                        open
-                      >
-                        <summary class="article-expander__title">Hostile Inference: Exploiting Docker Model Runner for Container Escapes</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.thezdi.com/blog/2026/11/17/hostile-inference-exploiting-docker-model-runner-for-container-escapes">
-                          <div class="article-summary-box-inner media-object">
-                            <span class="media-object__text">
-                              <span>Local LLM inference is seeing adoption in default developer workflows, and the tooling that serves those models now ships inside products developers already trust. One of those is Docker Model Runner (DMR), the feature in Docker Desktop that pulls, runs, and serves models locally. In November 2025, we reported ZDI-26-150 / CVE-2026-28400, a denial-of-service (on macOS) stemming from an unauthenticated argument-injection vulnerability in DMR. A container created with the default set of privileges could overwrite and corrupt the Docker Desktop VM’s data disk. Further analysis, under non-default configurations, turned the same primitive into arbitrary code execution on the host, on both macOS and Windows.
-In this post, we walk through the full chain: the argument-injection primitive, the host…</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >Wiz Blog | RSS feed</button>
-                  <a class="source-heading__link" href="https://www.wiz.io">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities"
-                        open
-                      >
-                        <summary class="article-expander__title">Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://www.datocms-assets.com/75231/1794936719-img_7875.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Two critical HTTP/2 flaws can allow attackers to compromise NGINX servers, putting the websites, APIs, and sensitive data they handle at risk.</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;98
-                                  min&hairsp;)</span>
-                            </span>
-                          </div>
-                        </a>
-                      </details>
-                    </article>
-                </section>
-              </section>
-            </li>
-            <li class="card__section">
-              <section class="js-toggle-accordions-scope">
-                <h3 class="source-heading">
-                  <button
-                    class="source-heading__name"
-                    data-action="toggle-accordions"
-                    title="Click to toggle the source, Ctrl + click to toggle all."
-                  >Elastic Security Labs</button>
-                  <a class="source-heading__link" href="https://www.elastic.co/security-labs">Open</a>
-                </h3>
-                <section class="articles-per-source">
-                    <article>
-                      <details
-                        class="article-expander"
-                        data-action="toggle-native-accordion"
-                        data-accordion-key="we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published"
-                        open
-                      >
-                        <summary class="article-expander__title">We caught the agent-framework PyPI compromise six minutes after it published</summary>
-                        <a class="article-summary-link article-summary-box-outer" href="https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published">
-                          <div class="article-summary-box-inner media-object">
-                              <img src="https://static-www.elastic.co/v3/assets/bltefdd0b53724fa2ce/blt9f0c85b0fbfc8440/6afdfa0277abc4ce81d3ae97/image2.png" loading="lazy" class="media-object__media article-image" />
-                            <span class="media-object__text">
-                              <span>Versions 1.26.1 and 1.26.2 stole Azure, Azure DevOps and GitHub Actions tokens from a .pth hook that ran on every Python launch, so if either one touched a build agent or a laptop, assume every secret on that host is gone.</span>
-                                &ensp;<span class="article-reading-time">(&hairsp;119
                                   min&hairsp;)</span>
                             </span>
                           </div>
@@ -31362,8 +31328,8 @@ to Minimum Viable Product</span>
       </section>
 
     <footer>
-      <a class="footer-link" href="https://github.com/stephenbradshaw/offsecfeed/actions/runs/50214982333">
-        <time id="build-timestamp" datetime="2026-12-18T03:10:58.840Z">2026-12-18T03:10:58.840Z</time>
+      <a class="footer-link" href="https://github.com/stephenbradshaw/offsecfeed/actions/runs/50435251900">
+        <time id="build-timestamp" datetime="2026-12-19T03:04:29.711Z">2026-12-19T03:04:29.711Z</time>
       </a>
       <a class="footer-link" href="https://github.com/osmoscraft/osmosfeed">osmosfeed 1.15.1</a>
     </footer>

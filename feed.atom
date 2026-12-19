@@ -2,10 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://stephenbradshaw.github.io/offsecfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-18T03:10:58.898Z</updated>
+    <updated>2026-12-19T03:04:29.764Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://stephenbradshaw.github.io/offsecfeed/index.html"/>
     <link rel="self" href="https://stephenbradshaw.github.io/offsecfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities]]></title>
+        <id>suomirat-rust-backdoor-clickfix-kongtuke</id>
+        <link href="https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke"/>
+        <updated>2026-12-18T23:42:23.000Z</updated>
+        <summary type="html"><![CDATA[Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732.]]></summary>
+        <author>
+            <name>Daniel Stepanic,Jia Yu Chan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Browser Needed the Signing Key, So the Server Gave It to Everyone]]></title>
+        <id>https://www.synack.com/?p=31926</id>
+        <link href="https://www.synack.com/blog/leaked-jwt-signing-key-admin-takeover/"/>
+        <updated>2026-12-18T19:55:08.000Z</updated>
+        <summary type="html"><![CDATA[An unauthenticated configuration endpoint returned the server’s JWT signing key, Basic-auth credentials, and internal infrastructure config to any anonymous visitor. With the leaked key, our autonomous agent, Sara AI, showed how an attacker could forge an admin JWT, dump the superadmin account, and recover its plaintext password, turning a config leak into full administrative account takeover.
+The post The Browser Needed the Signing Key, So the Server Gave It to Everyone appeared first on Synack.]]></summary>
+        <author>
+            <name>Phil Whitby</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Concurrency in the Linux IP stack using RSS and IP fragmentation]]></title>
+        <id>https://projectzero.google/2026/12/linux-ip-concurrency.html</id>
+        <link href="https://projectzero.google/2026/12/linux-ip-concurrency.html"/>
+        <updated>2026-12-18T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that likely depends on environmental factors and the process model used by the targeted userspace TCP server. Instead, I want to show the mechanism of how this type of concurrency can occur to encourage comprehensive remediation of the issue. Thanks to Willem de Bruijn for discussing the idea and pointing me to relevant documentation.]]></summary>
+        <author>
+            <name>Project Zero</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Defending Against a New Generation of AI-Powered Attacks]]></title>
         <id>https://www.wiz.io/blog/defending-against-ai-powered-attacks</id>
@@ -25,6 +56,16 @@
 The post Introducing Manticore, a Go library for Building Security Tools appeared first on SpecterOps.]]></summary>
         <author>
             <name>Remi GASCOU</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Agentic telemetry is evolving; are your security detections keeping up?]]></title>
+        <id>agentic-telemetry-security-detections</id>
+        <link href="https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections"/>
+        <updated>2026-12-17T16:39:46.000Z</updated>
+        <summary type="html"><![CDATA[Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable.]]></summary>
+        <author>
+            <name>Mika Ayenson</name>
         </author>
     </entry>
     <entry>
@@ -56,6 +97,16 @@ The post PTP’s next chapter: entering the public markets appeared first on Pen
         <summary type="html"><![CDATA[Code repositories store valuable intellectual property and sensitive data, including source code, API keys, and access tokens. Compromises can expose organizational systems, disrupt operations, damage infrastructure, and impact customers through supply chain attacks. This blog post explores detection use cases for monitoring such activity across GitHub Enterprise and Organizations.]]></summary>
         <author>
             <name>Stamatios Chatzimangou</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Malware and cryptography 50 - encrypt/decrypt payload with PRINCE. Simple C example.]]></title>
+        <id>https://cocomelonc.github.io/malware/2026/12/16/malware-cryptography-50.html</id>
+        <link href="https://cocomelonc.github.io/malware/2026/12/16/malware-cryptography-50.html"/>
+        <updated>2026-12-16T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[﷽]]></summary>
+        <author>
+            <name>cocomelonc</name>
         </author>
     </entry>
     <entry>
@@ -2357,68 +2408,6 @@ The post Breaking Free:  A New Jailbreak for the Unitree Go2 appeared first on 
 The post The FBI ARTEX Advisory and the Paths to Your Critical Systems  appeared first on SpecterOps.]]></summary>
         <author>
             <name>Justin Kohler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[External Network Penetration Testing: Enterprise Methodology and What’s Included]]></title>
-        <id>https://www.synack.com/?p=31665</id>
-        <link href="https://www.synack.com/blog/external-network-penetration-testing/"/>
-        <updated>2026-11-19T13:42:08.000Z</updated>
-        <summary type="html"><![CDATA[What External Network Penetration Testing Covers External network penetration testing evaluates an organization’s internet-facing infrastructure from the position of an attacker who holds no credentials and no internal access, working from publicly available information the same way a real adversary would. That starting position is what separates it from every other testing discipline, since the […]
-The post External Network Penetration Testing: Enterprise Methodology and What’s Included appeared first on Synack.]]></summary>
-        <author>
-            <name>Tim Nordvedt</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Optical recon over light - part 2. Android Build metadata. Simple Kotlin and C example]]></title>
-        <id>https://cocomelonc.github.io/research/2026/11/18/physical-covert-channels-2.html</id>
-        <link href="https://cocomelonc.github.io/research/2026/11/18/physical-covert-channels-2.html"/>
-        <updated>2026-11-18T19:00:00.000Z</updated>
-        <summary type="html"><![CDATA[﷽]]></summary>
-        <author>
-            <name>cocomelonc</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SMS of Death: how an 8-byte payload can crash Android’s telephony stack]]></title>
-        <id>https://www.jamf.com/blog/sms-of-death-android-zero-click-vulnerability/</id>
-        <link href="https://www.jamf.com/blog/sms-of-death-android-zero-click-vulnerability/"/>
-        <updated>2026-11-18T18:07:00.000Z</updated>
-        <summary type="html"><![CDATA[A zero-click Android flaw lets one malformed SMS crash the telephony process, dropping calls and causing repeated disruption.]]></summary>
-        <author>
-            <name>Jamf Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hostile Inference: Exploiting Docker Model Runner for Container Escapes]]></title>
-        <id>5894c269e4fcb5e65a1ed623:58a5b38cb3db2bd67b608658:6afc8af3c5d2263869d154cd</id>
-        <link href="https://www.thezdi.com/blog/2026/11/17/hostile-inference-exploiting-docker-model-runner-for-container-escapes"/>
-        <updated>2026-11-18T17:23:52.000Z</updated>
-        <summary type="html"><![CDATA[Local LLM inference is seeing adoption in default developer workflows, and the tooling that serves those models now ships inside products developers already trust. One of those is Docker Model Runner (DMR), the feature in Docker Desktop that pulls, runs, and serves models locally. In November 2025, we reported ZDI-26-150 / CVE-2026-28400, a denial-of-service (on macOS) stemming from an unauthenticated argument-injection vulnerability in DMR. A container created with the default set of privileges could overwrite and corrupt the Docker Desktop VM’s data disk. Further analysis, under non-default configurations, turned the same primitive into arbitrary code execution on the host, on both macOS and Windows.
-In this post, we walk through the full chain: the argument-injection primitive, the host…]]></summary>
-        <author>
-            <name>Nitesh Surana</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007]]></title>
-        <id>https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities</id>
-        <link href="https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities"/>
-        <updated>2026-11-18T15:13:20.000Z</updated>
-        <summary type="html"><![CDATA[Two critical HTTP/2 flaws can allow attackers to compromise NGINX servers, putting the websites, APIs, and sensitive data they handle at risk.]]></summary>
-        <author>
-            <name>Nir Ohfeld</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We caught the agent-framework PyPI compromise six minutes after it published]]></title>
-        <id>we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published</id>
-        <link href="https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published"/>
-        <updated>2026-11-18T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Versions 1.26.1 and 1.26.2 stole Azure, Azure DevOps and GitHub Actions tokens from a .pth hook that ran on every Python launch, so if either one touched a build agent or a laptop, assume every secret on that host is gone.]]></summary>
-        <author>
-            <name>Elastic Security Labs</name>
         </author>
     </entry>
     <entry>
