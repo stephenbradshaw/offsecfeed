@@ -14028,6 +14028,16 @@
       "siteUrl": "https://blog.trailofbits.com/",
       "articles": [
         {
+          "id": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+          "author": null,
+          "description": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep, a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of 256-bit elliptic curve cryptography or non-post-quantum cryptography and builds a CycloneDX inventory for your codebase. Cryptogrep supports 26 libraries across nine languages, including Go, Java, Kotlin, JavaScript, TypeScript, Python, Swift, C, and C++.\nAnswering the call to accelerate post-quantum migration\nOn December 2, the NSA released new guidance urging US companies to accelerate their transition to post-quantum cryptography. On December 5, OpenAI and Anthropic released a joint statement confirming that both labs…",
+          "link": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
+          "publishedOn": "2026-12-23T12:00:00.000Z",
+          "wordCount": 789,
+          "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+          "imageUrl": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/10pmcrypto_socialbanner.png"
+        },
+        {
           "id": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
           "author": null,
           "description": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month by adding --unshare-ipc to the web editor’s Bubblewrap configuration, giving each sandbox its own IPC namespace. If your team uses Lean or shares it with other systems that run untrusted code on shared infrastructure, define what sandboxed sessions are allowed to share and test whether they can access private resources.\nWe discovered this bug during a one-week Patch the Planet campaign for the Lean Focused Research Organization (FRO), using Open…",
@@ -14085,7 +14095,18 @@
       "title": "markitzeroday.com",
       "feedUrl": "https://markitzeroday.com/feed.xml",
       "siteUrl": "https://markitzeroday.com/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://markitzeroday.com/2026/12/23/leveraging-shodan-for-pentesting-and-monitoring.html",
+          "author": null,
+          "description": "While active scanning is essential, it is also noisy, slow, and often gets blocked. Recently, I have been shifting my workflow to lean more on Shodan. It allows for a passive approach that bypasses typical rate-limiting and WAF triggers.",
+          "link": "https://markitzeroday.com/2026/12/23/leveraging-shodan-for-pentesting-and-monitoring.html",
+          "publishedOn": "2026-12-23T00:00:00.000Z",
+          "wordCount": null,
+          "title": "Leveraging Shodan for Attack and Defence",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "The Human Machine Interface",
@@ -14424,6 +14445,16 @@
       "feedUrl": "https://bishopfox.com/feeds/blog.rss",
       "siteUrl": "https://bishopfox.com/",
       "articles": [
+        {
+          "id": "https://bishopfox.com/blog/prompt-injection-systems-security-problem",
+          "author": null,
+          "description": "Getting a model to follow malicious instructions is only half the story. Bishop Fox explains how prompt injection chains into stored XSS and other downstream effects, and how least privilege, retrieved content handling, and safe output handling limit the damage in AI-powered applications.",
+          "link": "https://bishopfox.com/blog/prompt-injection-systems-security-problem",
+          "publishedOn": "2026-12-22T08:00:00.000Z",
+          "wordCount": 2886,
+          "title": "Prompt Injection is a Systems Security Problem",
+          "imageUrl": "https://assets.bishopfox.com/prod-1437/Icons/_1200x630_crop_center-center_82_none/Blog_Prompt-Injection-Systems-Security-Problem.jpg?mtime=1798047598"
+        },
         {
           "id": "https://bishopfox.com/blog/pruebas-de-seguridad-en-snowflake-metodología-detecciones-controles",
           "author": null,
@@ -15789,6 +15820,16 @@
           "imageUrl": "https://media.jamf.com/images/news/2026/mobile-zero-day-attacks-in-the-wild-cves.webp?h=400&q=80&w=700"
         },
         {
+          "id": "https://www.jamf.com/blog/telegram-android-voice-call-vulnerability/",
+          "author": null,
+          "description": "Researchers claim a Telegram calling bug could lead to Android root access, but Telegram disputes the exploit was demonstrated.",
+          "link": "https://www.jamf.com/blog/telegram-android-voice-call-vulnerability/",
+          "publishedOn": "2026-12-14T19:11:00.000Z",
+          "wordCount": 2325,
+          "title": "Telegram Android Voice-Call Vulnerability: Could Answering a Call Lead to Device Compromise?",
+          "imageUrl": "https://media.jamf.com/images/news/2026/telegram-android-voice-call-vulnerability.webp?h=400&q=80&w=700"
+        },
+        {
           "id": "https://www.jamf.com/blog/octo2-accessibility-abuse-forensic-artifacts/",
           "author": null,
           "description": "Octo2 hijacks Android's Accessibility Service to steal credentials and one-time codes, and this trace shows where it leaves evidence.",
@@ -15887,16 +15928,6 @@
           "wordCount": 1303,
           "title": "Jamf Nation: Apple admin community and support",
           "imageUrl": "https://media.jamf.com/images/news/2026/jamf-nation-apple-admin-community.webp?h=400&q=80&w=700"
-        },
-        {
-          "id": "https://www.jamf.com/blog/ai-cant-clone-iam-vendor-moat/",
-          "author": null,
-          "description": "AI can clone software quickly. IAM buyers should judge vendors on staying power, audited controls and proven operations — not code alone.",
-          "link": "https://www.jamf.com/blog/ai-cant-clone-iam-vendor-moat/",
-          "publishedOn": "2026-11-23T16:13:00.000Z",
-          "wordCount": 2398,
-          "title": "In the age of AI, not all identity and access management solutions are the same",
-          "imageUrl": "https://media.jamf.com/images/news/2026/ai-cant-clone-iam-vendor-moat.webp?h=400&q=80&w=700"
         }
       ]
     },
@@ -15957,6 +15988,36 @@
       "feedUrl": "https://www.wiz.io/feed/rss.xml",
       "siteUrl": "https://www.wiz.io",
       "articles": [
+        {
+          "id": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+          "author": "Amitai Cohen",
+          "description": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines.",
+          "link": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+          "publishedOn": "2026-12-23T16:46:14.000Z",
+          "wordCount": 29152,
+          "title": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
+          "enclosure": {
+            "url": "https://www.datocms-assets.com/75231/1798042368-image-22.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://www.datocms-assets.com/75231/1798042368-image-22.png"
+        },
+        {
+          "id": "https://www.wiz.io/blog/naughty-nice-list-ai-agents",
+          "author": "Tal Moriah",
+          "description": "How Wiz keeps Santa on schedule this holiday season",
+          "link": "https://www.wiz.io/blog/naughty-nice-list-ai-agents",
+          "publishedOn": "2026-12-23T13:45:55.000Z",
+          "wordCount": 29724,
+          "title": "Santa’s Second List: Which AI Agents Are Naughty or Nice?",
+          "enclosure": {
+            "url": "https://www.datocms-assets.com/75231/1797871065-naughty-or-nice-ai-agents-blog-cover.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "https://www.datocms-assets.com/75231/1797871065-naughty-or-nice-ai-agents-blog-cover.png"
+        },
         {
           "id": "https://www.wiz.io/blog/defending-against-ai-powered-attacks",
           "author": "Allison Jackson",
@@ -16361,21 +16422,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "https://www.datocms-assets.com/75231/1795544942-gemini_generated_image_4vgzpu4vgzpu4vgz.jpg"
-        },
-        {
-          "id": "https://www.wiz.io/blog/wiz-openai-codex-integration",
-          "author": "Snegha Ramnarayanan",
-          "description": "Bringing cloud security intelligence to AI-driven vulnerability investigation and code remediation.",
-          "link": "https://www.wiz.io/blog/wiz-openai-codex-integration",
-          "publishedOn": "2026-11-24T13:00:03.000Z",
-          "wordCount": 26080,
-          "title": "Powering the OpenAI Daybreak Defense Factory with Wiz Security Intelligence",
-          "enclosure": {
-            "url": "https://www.datocms-assets.com/75231/1794491284-openai-wiz.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "https://www.datocms-assets.com/75231/1794491284-openai-wiz.png"
         }
       ]
     },
