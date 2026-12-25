@@ -2,10 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://stephenbradshaw.github.io/offsecfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-24T04:05:05.170Z</updated>
+    <updated>2026-12-25T03:51:41.159Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://stephenbradshaw.github.io/offsecfeed/index.html"/>
     <link rel="self" href="https://stephenbradshaw.github.io/offsecfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[When a Login Link Hands Over the Whole Account]]></title>
+        <id>https://www.synack.com/?p=31974</id>
+        <link href="https://www.synack.com/blog/oauth-redirect-prefix-bypass-sso-account-takeover/"/>
+        <updated>2026-12-23T16:59:40.000Z</updated>
+        <summary type="html"><![CDATA[An SSO integration validated redirect targets by prefix and returned tokens directly in the URL fragment, allowing any attacker-controlled host carrying that prefix to collect a victim's credentials. A single click on a crafted login link hands an unauthenticated attacker full control of any portal account.
+The post When a Login Link Hands Over the Whole Account appeared first on Synack.]]></summary>
+        <author>
+            <name>Phil Whitby</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Cyber Incident Velocity in the Age of AI-Enabled Attackers]]></title>
         <id>https://www.wiz.io/blog/ai-cyber-incident-trends-data</id>
@@ -2206,79 +2217,6 @@ Bug bounty initiatives can be a useful tool for companies to source security res
 The post Beyond Branch Protection: Understanding GitHub Attack Paths appeared first on SpecterOps.]]></summary>
         <author>
             <name>Jared Atkinson</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Inside Agentic Offensive Frameworks: Intent IDs]]></title>
-        <id>https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn</id>
-        <link href="https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn"/>
-        <updated>2026-11-25T14:27:03.000Z</updated>
-        <summary type="html"><![CDATA[Intent IDs (iNNNN) from agentic offensive frameworks like ARTEX and Cairn are leaking into victim logs. We break down how these counters work in code, how defenders can use them to pace and deconflict attacker activity, and where the signal breaks down.]]></summary>
-        <author>
-            <name>Rami McCarthy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[icsScanner: Safe Active Vulnerability Scanning for ICS and OT Networks]]></title>
-        <id>https://bishopfox.com/blog/icsscanner-safe-vulnerability-scanning-ics-ot</id>
-        <link href="https://bishopfox.com/blog/icsscanner-safe-vulnerability-scanning-ics-ot"/>
-        <updated>2026-11-25T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Most scanners avoid ICS and OT networks because one bad probe can crash a PLC. Bishop Fox built icsScanner to fingerprint before every probe, cap confidence at what the evidence supports, and isolate physical-actuation findings in a separate tier. Learn how the safety architecture works.]]></summary>
-        <author>
-            <name>bishopfox.com</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jamf Nation: Apple admin community and support]]></title>
-        <id>https://www.jamf.com/blog/jamf-nation-apple-admin-community/</id>
-        <link href="https://www.jamf.com/blog/jamf-nation-apple-admin-community/"/>
-        <updated>2026-11-25T13:57:00.000Z</updated>
-        <summary type="html"><![CDATA[Jamf Nation forums offer Apple admins a place to find trusted information, advice and connection from fellow admins around the world.]]></summary>
-        <author>
-            <name>Jamf Blog</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Allow-list the Web Application Firewall (WAF) for your web app test]]></title>
-        <id>https://www.pentestpartners.com/?p=44855</id>
-        <link href="https://www.pentestpartners.com/security-blog/allow-list-the-web-application-firewall-waf-for-your-web-app-test/"/>
-        <updated>2026-11-25T10:46:24.000Z</updated>
-        <summary type="html"><![CDATA[TL;DR  “Do you need us to do anything with the WAF?”  It’s a common question during the kick-off call for a web app test. You’ve sorted the test accounts, shared the API documentation and agreed which hostnames are in scope. Then someone mentions the Web Application Firewall (WAF), and there’s a long pause. The answer […]
-The post Allow-list the Web Application Firewall (WAF) for your web app test  appeared first on Pen Test Partners.]]></summary>
-        <author>
-            <name>Alex Wallace</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Understanding the Root Cause of CVE‑2026‑119618]]></title>
-        <id>https://www.praetorian.com/?p=13473</id>
-        <link href="https://www.praetorian.com/blog/cve-2026-119618-2/"/>
-        <updated>2026-11-24T21:16:56.000Z</updated>
-        <summary type="html"><![CDATA[Investigating CVE‑2026‑119618 Recently, Apache released an advisory for CVE-2026-119618, an improper synchronization vulnerability in mod_http2 that causes heap corruption and, according to Apache, can lead to remote code execution. As soon as it was disclosed, we began analyzing the vulnerability to better understand the root cause and to build scanners and detections to identify vulnerable […]
-The post Understanding the Root Cause of CVE‑2026‑119618 appeared first on Praetorian.]]></summary>
-        <author>
-            <name>Michelle Rhodes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[“Do Good Security” and Other Lessons from Wiz’s FedRAMP VDR & VER Event]]></title>
-        <id>https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways</id>
-        <link href="https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways"/>
-        <updated>2026-11-24T18:36:13.000Z</updated>
-        <summary type="html"><![CDATA[Key highlights from government leaders, industry experts, and the Wiz FedRAMP team from our November 12th event on modernizing vulnerability management to meet FedRAMP’s new requirements.]]></summary>
-        <author>
-            <name>Bryan Rosensteel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Penetration Testing for Enterprise SaaS Platforms: What Changes at Scale]]></title>
-        <id>https://www.synack.com/?p=31688</id>
-        <link href="https://www.synack.com/blog/penetration-testing-enterprise-saas-platforms/"/>
-        <updated>2026-11-24T15:44:04.000Z</updated>
-        <summary type="html"><![CDATA[Penetration testing a SaaS platform differs from testing a single-tenant application mainly in three ways: tenant isolation, production testing constraints, and customer-driven requirements. Tenant-scoped authorization testing is the largest scope difference, since a flaw that lets one customer reach another customer's data is a category of risk a single-tenant application simply does not have. Establishing correct scope matters more than testing depth alone.
-The post Penetration Testing for Enterprise SaaS Platforms: What Changes at Scale appeared first on Synack.]]></summary>
-        <author>
-            <name>PJ Schlumbrecht</name>
         </author>
     </entry>
     <entry>
