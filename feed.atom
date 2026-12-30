@@ -2,10 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://stephenbradshaw.github.io/offsecfeed/index.html</id>
     <title>osmos::feed</title>
-    <updated>2026-12-29T05:16:53.988Z</updated>
+    <updated>2026-12-30T04:07:32.060Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://stephenbradshaw.github.io/offsecfeed/index.html"/>
     <link rel="self" href="https://stephenbradshaw.github.io/offsecfeed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Why AI Security Testing Needs Both Automation and Human Attackers]]></title>
+        <id>https://bishopfox.com/blog/why-ai-security-testing-needs-automation-human-attackers</id>
+        <link href="https://bishopfox.com/blog/why-ai-security-testing-needs-automation-human-attackers"/>
+        <updated>2026-12-29T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Automated tools bring scale, but they cannot chain exploits across cloud, identity, and application layers. This final post in the series shows how multi-turn automation and human offensive expertise work together to prove real business impact, plus four questions to ask any AI testing provider.]]></summary>
+        <author>
+            <name>bishopfox.com</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)]]></title>
+        <id>https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/</id>
+        <link href="https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/"/>
+        <updated>2026-12-29T06:17:26.000Z</updated>
+        <summary type="html"><![CDATA[Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension.
+A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account.
+
+I talked about this in my NahamCon and Prompt2Pwn keynote in November as an example of how I use AI to find issues. But I realized I had never written it up on the blog. So, here we go. I have been on the road for the last five weeks, and a post about Prompt2Pwn will follow in a day or two.]]></summary>
+        <author>
+            <name>Embrace The Red</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How we traced an AWS intrusion to three CyberStrikeAI hosts]]></title>
         <id>cyberstrikeai-aws-intrusion-infrastructure</id>
@@ -26,6 +49,16 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Umber Finch 🐦]]></title>
+        <id>https://objective-see.org/blog/blog_0x8B.html</id>
+        <link href="https://objective-see.org/blog/blog_0x8B.html"/>
+        <updated>2026-12-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Anthropic quietly embedded a device-fingerprinting component, dubbed Umber Finch, into Claude Desktop. In this blog post, we reverse engineer Claude Desktop's anti-fraud code on macOS, to uncover how it works and what it could collect about your Mac.]]></summary>
+        <author>
+            <name>Objective-See's Blog</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Malware and cryptography 52 - Möbius transform and algebraic normal form of S-boxes. Simple C and Python examples.]]></title>
         <id>https://cocomelonc.github.io/malware/2026/12/25/malware-cryptography-52.html</id>
         <link href="https://cocomelonc.github.io/malware/2026/12/25/malware-cryptography-52.html"/>
@@ -33,6 +66,16 @@
         <summary type="html"><![CDATA[﷽]]></summary>
         <author>
             <name>cocomelonc</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RPG Stealer: signed macOS stealer and RAT posing as a Chrome updater]]></title>
+        <id>https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/</id>
+        <link href="https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/"/>
+        <updated>2026-12-23T18:08:00.000Z</updated>
+        <summary type="html"><![CDATA[Jamf Threat Labs investigates RPG Stealer, a Developer ID-signed macOS infostealer and remote access tool disguised as a Chrome updater, an Apple-named LaunchAgent and a fake Full Disk Access prompt to harvest browser, keychain and wallet data while giving its operators shell and hidden-browser access.]]></summary>
+        <author>
+            <name>Jamf Blog</name>
         </author>
     </entry>
     <entry>
@@ -2124,57 +2167,6 @@ The post What Auditors Need Beyond a Penetration Test Report appeared first on S
         <summary type="html"><![CDATA[How Wiz’s new Cloud Guardrails and Code-to-Cloud Agent close the remediation loop to fix root causes and stop cloud misconfigurations from recurring.]]></summary>
         <author>
             <name>Gilad Berenblut</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The bug bounty website that tried to hack me]]></title>
-        <id>the-bug-bounty-website-that-tried-to-hack-me</id>
-        <link href="https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me"/>
-        <updated>2026-11-30T15:41:06.000Z</updated>
-        <summary type="html"><![CDATA[They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried to hack me back! While reviewing discover]]></summary>
-        <author>
-            <name>PortSwigger Research</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering]]></title>
-        <id>blt8e29af53bfd9e6f6</id>
-        <link href="https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/"/>
-        <updated>2026-11-30T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures.]]></summary>
-        <author>
-            <name>Gabriel Bernadett-Shapiro</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering]]></title>
-        <id>blt8e29af53bfd9e6f6</id>
-        <link href="https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/"/>
-        <updated>2026-11-30T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures.]]></summary>
-        <author>
-            <name>Gabriel Bernadett-Shapiro</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands]]></title>
-        <id>https://www.wiz.io/blog/wiz-at-reinvent-2026</id>
-        <link href="https://www.wiz.io/blog/wiz-at-reinvent-2026"/>
-        <updated>2026-11-30T13:01:02.000Z</updated>
-        <summary type="html"><![CDATA[Announcing new capabilities to help teams stay ahead of AI-powered attackers and agentic innovation, with deeper coverage and AI understanding from code to runtime]]></summary>
-        <author>
-            <name>Bandhna Bedi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Preinstalled but Not Safe. OnePlus OEM App Session Takeover Vulnerability]]></title>
-        <id>https://blog.doyensec.com/2026/11/30/oneplus-session-takeover.html</id>
-        <link href="https://blog.doyensec.com/2026/11/30/oneplus-session-takeover.html"/>
-        <updated>2026-11-29T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Incipit
-Bug bounty initiatives can be a useful tool for companies to source security research focused on their products and get ahead of attackers. From a security researcher’s perspective, it’s a great way to gain experience and contribute to the overall security of the Internet and the products we use every day. However, for the system to work, both parties need to adhere to certain unspoken rules. Researchers should coordinate the disclosure, while vendors need to ensure reasonably and timely responses to reports, bug fixes and transparent disclosure. The problem arises when part of this process breaks down: what should a researcher do with knowledge of an unfixed vulnerability when the vendor repeatedly fails to provide a remediation timeline? We believe that, after a reasonable disclo…]]></summary>
-        <author>
-            <name>Doyensec's Blog</name>
         </author>
     </entry>
     <entry>

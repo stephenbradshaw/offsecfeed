@@ -143,16 +143,6 @@
           "wordCount": 2711,
           "title": "HyperText Mischief Language",
           "imageUrl": "https://portswigger.net/cms/images/97/cf/ea82-twittercard-html-sanitizer-twitter.png"
-        },
-        {
-          "id": "the-bug-bounty-website-that-tried-to-hack-me",
-          "author": null,
-          "description": "They say there's a first time for everything - I've been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried to hack me back! While reviewing discover",
-          "link": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
-          "publishedOn": "2026-11-30T15:41:06.000Z",
-          "wordCount": 2126,
-          "title": "The bug bounty website that tried to hack me",
-          "imageUrl": "https://portswigger.net/cms/images/a6/df/3bac-twittercard-trap-article-dark.png"
         }
       ]
     },
@@ -13954,16 +13944,6 @@
           "wordCount": 2987,
           "title": "Glucose in the Air: Introduction to CGM Security",
           "imageUrl": null
-        },
-        {
-          "id": "https://blog.doyensec.com/2026/11/30/oneplus-session-takeover.html",
-          "author": null,
-          "description": "Incipit\nBug bounty initiatives can be a useful tool for companies to source security research focused on their products and get ahead of attackers. From a security researcher’s perspective, it’s a great way to gain experience and contribute to the overall security of the Internet and the products we use every day. However, for the system to work, both parties need to adhere to certain unspoken rules. Researchers should coordinate the disclosure, while vendors need to ensure reasonably and timely responses to reports, bug fixes and transparent disclosure. The problem arises when part of this process breaks down: what should a researcher do with knowledge of an unfixed vulnerability when the vendor repeatedly fails to provide a remediation timeline? We believe that, after a reasonable disclo…",
-          "link": "https://blog.doyensec.com/2026/11/30/oneplus-session-takeover.html",
-          "publishedOn": "2026-11-29T23:00:00.000Z",
-          "wordCount": 2581,
-          "title": "Preinstalled but Not Safe. OnePlus OEM App Session Takeover Vulnerability",
-          "imageUrl": null
         }
       ]
     },
@@ -14264,7 +14244,18 @@
       "title": "Embrace The Red",
       "feedUrl": "https://embracethered.com/blog/index.xml",
       "siteUrl": "https://embracethered.com/blog/",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+          "author": null,
+          "description": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension.\nA missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account.\n\nI talked about this in my NahamCon and Prompt2Pwn keynote in November as an example of how I use AI to find issues. But I realized I had never written it up on the blog. So, here we go. I have been on the road for the last five weeks, and a post about Prompt2Pwn will follow in a day or two.",
+          "link": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+          "publishedOn": "2026-12-29T06:17:26.000Z",
+          "wordCount": 2053,
+          "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+          "imageUrl": null
+        }
+      ]
     },
     {
       "title": "Pentest Blog",
@@ -14354,21 +14345,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt8e8fcb38b5224897/6b0ef112c5d779d6c4ae2c36/lc26_melissa_ftr.jpg"
-        },
-        {
-          "id": "blt8e29af53bfd9e6f6",
-          "author": "Gabriel Bernadett-Shapiro",
-          "description": "An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures.",
-          "link": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
-          "publishedOn": "2026-11-30T14:00:00.000Z",
-          "wordCount": null,
-          "title": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
-          "enclosure": {
-            "url": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt9cfa36ab932867e7/6b05a4911312d13f8c30ee49/BLA_ftr.jpg",
-            "length": "682301",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt9cfa36ab932867e7/6b05a4911312d13f8c30ee49/BLA_ftr.jpg"
         }
       ]
     },
@@ -14404,6 +14380,16 @@
       "feedUrl": "https://bishopfox.com/feeds/blog.rss",
       "siteUrl": "https://bishopfox.com/",
       "articles": [
+        {
+          "id": "https://bishopfox.com/blog/why-ai-security-testing-needs-automation-human-attackers",
+          "author": null,
+          "description": "Automated tools bring scale, but they cannot chain exploits across cloud, identity, and application layers. This final post in the series shows how multi-turn automation and human offensive expertise work together to prove real business impact, plus four questions to ask any AI testing provider.",
+          "link": "https://bishopfox.com/blog/why-ai-security-testing-needs-automation-human-attackers",
+          "publishedOn": "2026-12-29T08:00:00.000Z",
+          "wordCount": 3308,
+          "title": "Why AI Security Testing Needs Both Automation and Human Attackers",
+          "imageUrl": "https://assets.bishopfox.com/prod-1437/Icons/Blog_Why-AI-Security-Testing-Needs-Both-Automation-Human-Attackers.jpg"
+        },
         {
           "id": "https://bishopfox.com/blog/prompt-injection-systems-security-problem",
           "author": null,
@@ -14675,6 +14661,16 @@
       "feedUrl": "https://objective-see.org/rss.xml",
       "siteUrl": "https://www.objective-see.org",
       "articles": [
+        {
+          "id": "https://objective-see.org/blog/blog_0x8B.html",
+          "author": null,
+          "description": "Anthropic quietly embedded a device-fingerprinting component, dubbed Umber Finch, into Claude Desktop. In this blog post, we reverse engineer Claude Desktop's anti-fraud code on macOS, to uncover how it works and what it could collect about your Mac.",
+          "link": "https://objective-see.org/blog/blog_0x8B.html",
+          "publishedOn": "2026-12-28T00:00:00.000Z",
+          "wordCount": 3258,
+          "title": "Umber Finch 🐦",
+          "imageUrl": "https://objective-see.org/images/blog/blog_0x8B/preview.png"
+        },
         {
           "id": "https://objective-see.org/blog/blog_0x53.html",
           "author": null,
@@ -15764,6 +15760,16 @@
       "siteUrl": "https://www.jamf.com/blog/",
       "articles": [
         {
+          "id": "https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/",
+          "author": null,
+          "description": "Jamf Threat Labs investigates RPG Stealer, a Developer ID-signed macOS infostealer and remote access tool disguised as a Chrome updater, an Apple-named LaunchAgent and a fake Full Disk Access prompt to harvest browser, keychain and wallet data while giving its operators shell and hidden-browser access.",
+          "link": "https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/",
+          "publishedOn": "2026-12-23T18:08:00.000Z",
+          "wordCount": 5770,
+          "title": "RPG Stealer: signed macOS stealer and RAT posing as a Chrome updater",
+          "imageUrl": "https://media.jamf.com/images/news/2026/rpg-stealer-signed-macos-stealer.webp?h=400&q=80&w=700"
+        },
+        {
           "id": "https://www.jamf.com/blog/mobile-zero-day-attacks-in-the-wild-cves/",
           "author": null,
           "description": "Exploited mobile zero-days cluster in browsers, GPU drivers and kernel privilege escalation, showing what attackers target beyond raw CVE counts.",
@@ -15909,21 +15915,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt8e8fcb38b5224897/6b0ef112c5d779d6c4ae2c36/lc26_melissa_ftr.jpg"
-        },
-        {
-          "id": "blt8e29af53bfd9e6f6",
-          "author": "Gabriel Bernadett-Shapiro",
-          "description": "An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures.",
-          "link": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
-          "publishedOn": "2026-11-30T14:00:00.000Z",
-          "wordCount": null,
-          "title": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
-          "enclosure": {
-            "url": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt9cfa36ab932867e7/6b05a4911312d13f8c30ee49/BLA_ftr.jpg",
-            "length": "682301",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://images.contentstack.io/v3/assets/blt53c99b43892c2378/blt9cfa36ab932867e7/6b05a4911312d13f8c30ee49/BLA_ftr.jpg"
         }
       ]
     },
@@ -16291,21 +16282,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://www.datocms-assets.com/75231/1795619858-cloud-guardrails.png"
-        },
-        {
-          "id": "https://www.wiz.io/blog/wiz-at-reinvent-2026",
-          "author": "Bandhna Bedi",
-          "description": "Announcing new capabilities to help teams stay ahead of AI-powered attackers and agentic innovation, with deeper coverage and AI understanding from code to runtime",
-          "link": "https://www.wiz.io/blog/wiz-at-reinvent-2026",
-          "publishedOn": "2026-11-30T13:01:02.000Z",
-          "wordCount": 32451,
-          "title": "Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands",
-          "enclosure": {
-            "url": "https://www.datocms-assets.com/75231/1796043649-re-invent-product-summary-blog-header.png",
-            "length": "0",
-            "type": "image/png"
-          },
-          "imageUrl": "https://www.datocms-assets.com/75231/1796043649-re-invent-product-summary-blog-header.png"
         }
       ]
     },
